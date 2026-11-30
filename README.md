@@ -414,7 +414,7 @@
 |   分词语料库+代码    |        |  [百度网盘链接](https://pan.baidu.com/s/1MXZONaLgeaw0_TxZZDAIYQ)     - 提取码 pea6  |
 |  基于Bi-LSTM + CRF的中文分词+词性标注     |   keras实现     |  [link](https://github.com/GlassyWing/bi-lstm-crf)  |
 | 基于Universal Transformer + CRF 的中文分词和词性标注    |        |  [link](https://github.com/GlassyWing/transformer-word-segmenter)  |
-| 快速神经网络分词包     |    java version     |   [](https://github.com/yaoguangluo/NeroParser) |
+| 快速神经网络分词包     |    java version     |   [github](https://github.com/yaoguangluo/NeroParser) |
 |   chinese-xinhua      |    中华新华字典数据库及api，包括常用歇后语、成语、词语和汉字    |   [github](https://github.com/pwxcoo/chinese-xinhua)  |
 |   SpaCy 中文模型     |   包含Parser, NER, 语法树等功能。有一些英文package使用spacy的英文模型的，如果要适配中文，可能需要使用spacy中文模型。     |   [github](https://github.com/howl-anderson/Chinese_models_for_SpaCy)    |
 |    中文字符数据    |        |  [github](https://github.com/skishore/makemeahanzi)   |
@@ -703,9 +703,9 @@
 | :---        |    :---  |          :--- |
 |  用unet实现对文档表格的自动检测，表格重建      |        |   [github](https://github.com/chineseocr/table-ocr)  |
 |   pdftabextract    |  用于OCR识别后的表格信息解析，很强大      |    [link](https://github.com/WZBSocialScienceCenter/pdftabextract)   |
-| tabula-py    |     直接将pdf中的表格信息转换为pandas的dataframe，有java和python两种版本代码   |    [](https://github.com/chezou/tabula-py) |
+| tabula-py    |     直接将pdf中的表格信息转换为pandas的dataframe，有java和python两种版本代码   |    [github](https://github.com/chezou/tabula-py) |
 |   camelot     |   pdf表格解析       |  [link](https://github.com/atlanhq/camelot)  |
-| pdfplumber      |   pdf表格解析     | [](https://github.com/jsvine/pdfplumber)   |
+| pdfplumber      |   pdf表格解析     | [github](https://github.com/jsvine/pdfplumber)   |
 |   PubLayNet   |     能够划分段落、识别表格、图片   |  [link](https://github.com/ibm-aur-nlp/PubTabNet)  |
 |    从论文中提取表格数据 |        |    [github](https://github.com/paperswithcode/axcell) |
 |    用BERT在表格中寻找答案    |        |  [github](https://github.com/google-research/tapas)   |
