@@ -542,7 +542,6 @@
 |     京东商品知识图谱   |        |   [github](https://github.com/liuhuanyong/ProductKnowledgeGraph)  |
 |    基于远监督的中文关系抽取    |        |    [github](https://github.com/xiaolalala/Distant-Supervised-Chinese-Relation-Extraction) |
 |  基于医药知识图谱的智能问答系统      |        |   [github](https://github.com/YeYzheng/KGQA-Based-On-medicine) |
-|    BLINK最先进的实体链接库    |        |   [github](https://github.com/facebookresearch/BLINK)  |
 |   一个小型的证券知识图谱/知识库     |        |    [github](https://github.com/lemonhu/stock-knowledge-graph) |
 |   dstlr非结构化文本可扩展知识图谱构建平台     |        |   [github](https://github.com/dstlry/dstlr)  |
 |  百度百科人物词条属性抽取    |  用基于BERT的微调和特征提取方法来进行知识图谱      |   [github](https://github.com/sakuranew/BERT-AttributeExtraction)|
@@ -910,7 +909,6 @@
 |   Fancy-NLP用于建设商品画像的文本知识挖掘工具     |        |   [github](https://github.com/boat-group/fancy-nlp)  |
 |    全面简便的中文 NLP 工具包    |        |   [github](https://github.com/dongrixinyu/JioNLP)  |
 |   工业界常用基于DSSM向量化召回pipeline复现     |        |   [github](https://github.com/wangzhegeek/DSSM-Lookalike)  |
-|    Texthero文本数据高效处理包    |   包括预处理、关键词提取、命名实体识别、向量空间分析、文本可视化等     |  [github](https://github.com/jbesomi/texthero)   |
 |    nlpgnn图神经网络自然语言处理工具箱    |        |  [github](https://github.com/kyzhouhzau/NLPGNN)   |
 |    Macadam   |  以Tensorflow(Keras)和bert4keras为基础，专注于文本分类、序列标注和关系抽取的自然语言处理工具包     |    [github](https://github.com/yongzhuo/Macadam) |
 |    LineFlow面向所有深度学习框架的NLP数据高效加载器    |        |   [github](https://github.com/tofunlp/lineflow)  |
@@ -979,7 +977,6 @@
 |   BDCI2019金融负面信息判定     |        |   [github](https://github.com/A-Rain/BDCI2019-Negative_Finance_Info_Judge)  |
 |     开源的金融投资数据提取工具    |        |    [github](https://github.com/PKUJohnson/OpenData) |
 |    金融领域自然语言处理研究资源大列表    |        |    [github](https://github.com/icoxfog417/awesome-financial-nlp) |
-|   基于金融-司法领域(兼有闲聊性质)的聊天机器人     |        |   [github](https://github.com/charlesXu86/Chatbot_CN)  |
 |小型金融知识图谱构流程示范| |[github](https://github.com/jm199504/Financial-Knowledge-Graphs)|
 
 # 医疗自然语言处理
@@ -988,9 +985,7 @@
 | :---        |    :---  |          :--- |
 |   中文医学NLP公开资源整理     |        |   [github](https://github.com/GanjinZero/awesome_Chinese_medical_NLP)  |
 |    spaCy 医学文本挖掘与信息提取    |        |  [github](https://github.com/NLPatVCU/medaCy)   |
-|    构建医疗实体识别的模型 |   包含词典和语料标注，基于python    |  [github](https://github.com/yixiu00001/LSTM-CRF-medical)   |
 |     基于医疗领域知识图谱的问答系统   |        |   [github](https://github.com/zhihao-chen/QASystemOnMedicalGraph) 该repo参考了[github](https://github.com/liuhuanyong/QASystemOnMedicalKG)   |
-|     Chinese medical dialogue data 中文医疗对话数据集   |        |   [github](https://github.com/Toyhom/Chinese-medical-dialogue-data)  |
 |    一个大规模医疗对话数据集    |   包含110万医学咨询，400万条医患对话    |    [github](https://github.com/UCSD-AI4H/Medical-Dialogue-System) |
 |   新冠肺炎相关数据     |  新冠及其他类型肺炎中文医疗对话数据集；清华大学等机构的开放数据源（COVID-19）   | [github](https://www。aminer。cn/data-covid19/)<br>  [github](https://github.com/UCSD-AI4H/COVID-Dialogue) |
 
@@ -1001,8 +996,6 @@
 | :---        |    :---  |          :--- |
 |    Blackstone面向非结构化法律文本的spaCy pipeline和NLP模型    |        |    [github](https://github.com/ICLRandD/Blackstone) |
 |   法务智能文献资源列表     |        |  [github](https://github.com/thunlp/LegalPapers)   |
-|   基于金融-司法领域(兼有闲聊性质)的聊天机器人     |        |   [github](https://github.com/charlesXu86/Chatbot_CN)  |
-|   罪名法务名词及分类模型    |    包含856项罪名知识图谱, 基于280万罪名训练库的罪名预测,基于20W法务问答对的13类问题分类与法律资讯问答功能    |    [github](https://github.com/liuhuanyong/CrimeKgAssitant)     |
 |法律NLP相关资源大列表||[github](https://github.com/maastrichtlawtech/awesome-legal-nlp)|
 
 # 文本生成图像
