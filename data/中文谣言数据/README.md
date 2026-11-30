@@ -11,7 +11,7 @@
 * **informerName**: 举报者微博名称
 * **informerUrl**: 举报者微博链接
 * **rumormongerName**: 发布谣言者的微博名称
-* **rumormongerUr**: 发布谣言者的微博链接
+* **rumormongerUrl**: 发布谣言者的微博链接
 * **rumorText**: 谣言内容
 * **visitTimes**: 该谣言被访问次数
 * **result**: 该谣言审查结果
