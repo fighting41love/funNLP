@@ -164,7 +164,6 @@
 |  GitHub宝藏库，里面整理了GPT相关的各种开源项目    |       |    [github](https://github.com/EwingYangs/awesome-open-gpt)   |
 |  ChatGPT中文指南    |       |   [gitlab](https://gitlab.com/awesomeai/awesome-chatgpt-zh)    |
 |   探讨了ChatGPT在自然语言处理中的应用、优势、限制以及未来发展方向   |   强调了在使用该技术时的伦理道德考量和提示工程技术。    |    [paper](https://arxiv.org/abs/2304.02017)   |
-|大型语言模型相关文献资源列表||[github](https://github.com/RUCAIBox/LLMSurvey)|
 |大型语言模型文献综述--中文版||[github](https://github.com/fighting41love/funNLP/tree/master/data/paper/LLM_Survey_Chinese_0418.pdf)|
 |ChatGPT 相关资源大列表||[github](https://github.com/OpenMindClub/awesome-chatgpt)|
 |Pre-Training to Learn in Context||[paper](https://arxiv.org/abs/2305.09137)|
@@ -329,7 +328,6 @@
 |   thu指令训练数据   |    设计了一套流程来自动产生多样化高质量的多轮指令对话数据UltraChat，并进行了细致的人工后处理。现已将英文数据全部开源，共计150余万条，是开源社区数量最多的高质量指令数据之一   |   [github](https://github.com/thunlp/UltraChat/)    |
 |   多模态数据集MMC4   |    5.8亿图片，1亿文档，400亿token   |   [github](https://github.com/allenai/mmc4)    |
 |  EleutherAI 数据   |   800g的文本语料给你整合好了免费下载，不知道trian出来的model质量如何，打算试试：    |    [pile data](huggingface.co/datasets/EleutherAI/the_pile)    [paper](http://t.cn/A6NqJ2Zl)   |
-|UltraChat|大规模、信息丰富、多样化的多轮对话数据|[github](https://github.com/thunlp/UltraChat)|
 |ConvFinQA金融数据问答||[github](https://robustfin.github.io/2023/shared_task)|
 |   The botbots dataset   |  一个包含对话内容的数据集，对话内容来自于两个ChatGPT实例(gpt-3.5-turbo)，CLT命令和对话提示来自GPT-4，覆盖多种情境和任务，生成成本约为35美元，可用于研究和训练更小的对话模型(如Alpaca)     |   [github](https://github.com/radi-cho/botbots)    |
 |  alpaca_chinese_dataset - 人工精调的中文对话数据集    |       |   [github](https://github.com/hikariming/alpaca_chinese_dataset)    |
@@ -361,7 +359,6 @@
 |    对联数据    |   700,000 couplets, 超过70万对对联     |   [github](https://github.com/wb14123/couplet-dataset)  |
 |   《配色辞典》数据集     |        |  [github](https://github.com/mattdesl/dictionary-of-colour-combinations)   |
 |    42GB的JD客服对话数据(CSDD)    |        |   [github](https://github.com/jd-aig/nlp_baai/tree/master/pretrained_models_and_embeddings)  |
-|  70万对联数据       |        | [link](https://github.com/wb14123/couplet-dataset)   |
 |   用户名黑名单列表    |        |   [github](https://github.com/marteinn/The-Big-Username-Blacklist)  |
 |     依存句法分析语料   |    4万句高质量标注数据    |  [Homepage](http//hlt.suda.edu.cn/indexphp/Nlpcc-2019-shared-task)  |
 |      人民日报语料处理工具集  |        |  [github](https://github.com/howl-anderson/tools_for_corpus_of_people_daily)   |
@@ -370,7 +367,6 @@
 |    中文自然语言处理相关的开放任务    |  数据集以及当前最佳结果     |    [github](https://github.com/didi/ChineseNLP) |
 |    中文缩写数据集    |        |   [github](https://github.com/zhangyics/Chinese-abbreviation-dataset)  |
 |    中文任务基准测评     |    代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜    |   [github](https://github.com/CLUEbenchmark/CLUE)  |
-|   中文谣言数据库    |        |  [github](https://github.com/thunlp/Chinese_Rumor_Dataset)   |
 |     CLUEDatasetSearch    |   中英文NLP数据集搜索所有中文NLP数据集，附常用英文NLP数据集     |   [github](https://github.com/CLUEbenchmark/CLUEDatasetSearch)  |
 |    多文档摘要数据集    |        |  [github](https://github.com/complementizer/wcep-mds-dataset)   |
 |    让人人都变得“彬彬有礼”礼貌迁移任务   |  在保留意义的同时将非礼貌语句转换为礼貌语句，提供包含139M + 实例的数据集       |   [paper and code](https://arxiv.org/abs/200414257)  |
@@ -384,10 +380,7 @@
 |    OPUS-100    |   以英文为中心的多语(100种)平行语料     |   [github](https://github.com/EdinburghNLP/opus-100-corpus)  |
 |      中文阅读理解数据集  |        |   [github](https://github.com/ymcui/Chinese-RC-Datasets)  |
 |    中文自然语言处理向量合集    |        |   [github](https://github.com/liuhuanyong/ChineseEmbedding)  |
-|    中文语言理解测评基准    |包括代表性的数据集、基准(预训练)模型、语料库、排行榜       |  [github](https://github.com/CLUEbenchmark/CLUE)   |
 |  NLP数据集/基准任务大列表     |        |  [github](https://quantumstatcom/dataset/datasethtml)   |
-|   LitBankNLP数据集     |   支持自然语言处理和计算人文学科任务的100部带标记英文小说语料     | [github](https://github.com/dbamman/litbank)    |
-|70万对联数据||[github](https://github.com/wb14123/couplet-dataset)|
 |文言文（古文）-现代文平行语料|短篇章中包括了《论语》、《孟子》、《左传》等篇幅较短的古籍，已和《资治通鉴》合并|[github](https://github.com/NiuTrans/Classical-Modern)|
 |COLDDateset，中文冒犯性语言检测数据集|涵盖了种族、性别和地区等话题内容，数据待论文发表后放出|[paper](https://arxiv.org/pdf/2201.06025.pdf)|
 |GAOKAO-bench：以中国高考题目作为数据集|以中国高考题目作为数据集，评估大语言模型的语言理解能力和逻辑推理能力的测评框架，包含1781道选择题、218道填空题和812道解答题|[github](https://github.com/OpenLMLab/GAOKAO-Bench)|
@@ -425,7 +418,6 @@
 |    汉字、词语、成语查询接口    |        |   [github](https://github.com/netnr/zidian/tree/206028e5ce9a608afc583820df8dc2d1d4b61781)  |
 |    103976个英语单词库包    |    （sql版，csv版，Excel版）    |  [github](https://github.com/1eez/103976)   |
 |    英文脏话大列表    |        |   [github](https://github.com/zacanger/profane-words)  |
-|      词语拼音数据  |        |   [github](https://github.com/mozillazg/phrase-pinyin-data)  |
 |   186种语言的数字叫法库     |        |   [github](https://github.com/google/UniNum)  |
 |    世界各国大规模人名库    |        |   [github](https://github.com/philipperemy/name-dataset)  |
 |   汉字字符特征提取器 (featurizer)     |   提取汉字的特征（发音特征、字形特征）用做深度学习的特征     |   [github](https://github.com/howl-anderson/hanzi_char_featurizer)  |
@@ -454,7 +446,6 @@
 | 文本分类实践     |        |  [github](https://github.com/NLPScott/bert-Chinese-classification-task)  |
 |  bert tutorial文本分类教程     |        | [github](https://github.com/Socialbird-AILab/BERT-Classification-Tutorial) |
 | bert pytorch实现       |        |  [github](https://github.com/huggingface/pytorch-pretrained-BERT)  |
-|   bert pytorch实现      |        |  [github](https://github.com/huggingface/pytorch-pretrained-BERT)  |
 |  BERT生成句向量，BERT做文本分类、文本相似度计算     |        | [github](https://github.com/terrifyzhao/bert-utils)   |
 |  bert、ELMO的图解     |        |  [github](https://jalammargithubio/illustrated-bert/)  |
 |  BERT Pre-trained models and downstream applications     |        |  [github](https://github.com/asyml/texar/tree/master/examples/bert)  |
@@ -474,7 +465,6 @@
 |    用Transformers(BERT, XLNet, Bart, Electra, Roberta, XLM-Roberta)预测下一个词(模型比较)    |        |  [github](https://github.com/renatoviolin/next_word_prediction)   |
 |   TensorFlow Hub     |    40+种语言的新语言模型(包括中文)    |  [link](https://tfhub.dev/google/collections/wiki40b-lm/1)   |
 |   UER     | 基于不同语料、编码器、目标任务的中文预训练模型仓库（包括BERT、GPT、ELMO等）       |  [github](https://github.com/dbiir/UER-py)    |
-|    开源预训练语言模型合集    |        |  [github](https://github.com/ZhuiyiTechnology/pretrained-models)   |
 |   多语言句向量包     |        |  [github](https://github.com/yannvgn/laserembeddings)   |
 |Language Model as a Service (LMaaS)|语言模型即服务|[github](https://github.com/txsun1997/LMaaS-Papers)|
 |开源语言模型GPT-NeoX-20B|200亿参数，是目前最大的可公开访问的预训练通用自回归语言模型|[github](https://github.com/EleutherAI/gpt-neox)|
@@ -495,8 +485,6 @@
 |    构建医疗实体识别的模型 |   包含词典和语料标注，基于python    |  [github](https://github.com/yixiu00001/LSTM-CRF-medical)   |
 |    基于TensorFlow和BERT的管道式实体及关系抽取    |       - Entity and Relation Extraction Based on TensorFlow and BERT 基于TensorFlow和BERT的管道式实体及关系抽取，2019语言与智能技术竞赛信息抽取任务解决方案。Schema based Knowledge Extraction, SKE 2019   |   [github](https://github.com/yuanxiaosc/Entity-Relation-Extraction)  |
 | 中文命名实体识别NeuroNER vs BertNER       |        |    [github](https://github.com/EOA-AILab/NER-Chinese) |
-|  基于BERT的中文命名实体识别      |        |  [github](https://github.com/lonePatient/BERT-NER-Pytorch)   |
-|    中文关键短语抽取工具    |        |  [github](https://github.com/dongrixinyu/chinese_keyphrase_extractor)   |
 | bert      |     用于中文命名实体识别 tensorflow版本   |   [github](https://github.com/macanv/BERT-BiLSTM-CRF-NER)  |
 |   bert-Kashgari     |    基于 keras 的封装分类标注框架 Kashgari，几分钟即可搭建一个分类或者序列标注模型     |  [github](https://github.com/BrikerMan/Kashgari)  |
 |    cocoNLP    |  人名、地址、邮箱、手机号、手机归属地 等信息的抽取，rake短语抽取算法。  |   [github](https://github.com/fighting41love/cocoNLP)|
@@ -565,7 +553,6 @@
 |   自动对联数据及机器人    |        | [代码 link](https://github.com/wb14123/seq2seq-couplet) <br> [70万对联数据](https://github.com/wb14123/couplet-dataset)     |
 |   自动生成评论     |   用Transformer编解码模型实现的根据Hacker News文章标题生成评论     |   [github](https://github.com/leod/hncynic)  |
 |    自然语言生成SQL语句（英文）    |        |   [github](https://github.com/paulfitz/mlsql)  |
-|    自然语言生成资源大全    |        |   [github](https://github.com/tokenmill/awesome-nlg)  |
 |    中文生成任务基准测评    |        |  [github](https://github.com/CLUEbenchmark/CLGE)   |
 |     基于GPT2的特定主题文本生成/文本增广   |        |   [github](https://github.com/prakhar21/TextAugmentation-GPT2)  |
 |     编码、标记和实现一种可控高效的文本生成方法   |        |   [github](https://github.com/yannvgn/laserembeddings)  |
@@ -593,7 +580,6 @@
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :---  |          :--- |
 |    中文聊天机器人    |  根据自己的语料训练出自己想要的聊天机器人，可以用于智能客服、在线问答、智能聊天等场景      |   [github](https://github.com/Doragd/Chinese-Chatbot-PyTorch-Implementation)  |
-|   有趣的情趣robot qingyun      |    qingyun 训练出来的中文聊天机器人     |   [github](https://github.com/Doragd/Chinese-Chatbot-PyTorch-Implementation)  |
 |     开放了对话机器人、知识图谱、语义理解、自然语言处理工具及数据   |        |   [github](https://wwwownthinkcom/#header-n30)  |
 |  qa对的机器人      |    Amodel-for-Retrivalchatbot - 客服机器人，Chinese Retreival chatbot（中文检索式机器人）    | [git](https://github.com/WenRichard/QAmodel-for-Retrievalchatbot)   |
 |  ConvLab开源多域端到端对话系统平台      |        |  [github](https://github.com/ConvLab/ConvLab)   |
@@ -613,7 +599,6 @@
 |    用Quora问题对训练的T5问题意译(Paraphrase)    |        |   [github](https://github.com/renatoviolin/T5-paraphrase-generation)  |
 |    Google发布Taskmaster-2自然语言任务对话数据集    |        |   [github](https://github.com/google-research-datasets/Taskmaster/tree/master/TM-2-2020)  |
 |    Haystack灵活、强大的可扩展问答(QA)框架    |        |   [github](https://github.com/deepset-ai/haystack)  |
-|    端到端的封闭域对话系统    |        |   [github](https://github.com/cdqa-suite/cdQA)  |
 |   Amazon发布基于知识的人-人开放领域对话数据集     |        |   [github](https://github.com/alexa/alexa-prize-topical-chat-dataset/)  |
 |    基于百度webqa与dureader数据集训练的Albert Large QA模型    |        |   [github](https://github.com/wptoux/albert-chinese-large-webqa/tree/master)  |
 |   CommonsenseQA面向常识的英文QA挑战     |        |   [link](https://www.tau-nlp.org/commonsenseqa)  |
@@ -628,7 +613,6 @@
 | :---        |    :---  |          :--- |
 |  中文文本纠错模块代码      |        |  [github](https://github.com/zedom1/error-detection)   |
 |    英文拼写检查库    |        |   [github](https://github.com/barrust/pyspellchecker)  |
-|  python拼写检查库      |        |  [github](https://github.com/barrust/pyspellchecker)   |
 |    GitHub Typo Corpus大规模GitHub多语言拼写错误/语法错误数据集    |        |   [github](https://github.com/mhagiwara/github-typo-corpus)  |
 |    BertPunc基于BERT的最先进标点修复模型    |        |   [github](https://github.com/nkrnrnk/BertPunc)  |
 |    中文写作校对工具    |        |  [github](https://xiezuocat.com/#/)   |
@@ -661,7 +645,6 @@
 |    CoVoSTFacebook发布的多语种语音-文本翻译语料库    | 包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文      |    [github](https://github.com/facebookresearch/covost) |
 |    Parakeet基于PaddlePaddle的文本-语音合成    |        |   [github](https://github.com/PaddlePaddle/Parakeet)  |
 |     (Java)准确的语音自然语言检测库   |        |   [github](https://github.com/pemistahl/lingua)  |
-|   CoVoSTFacebook发布的多语种语音-文本翻译语料库     |        |   [github](https://github.com/facebookresearch/covost)  |
 |   TensorFlow 2 实现的文本语音合成     |        |   [github](https://github.com/as-ideas/TransformerTTS)  |
 |    Python音频特征提取包    |        |  [github](https://github.com/novoic/surfboard)   |
 |   ViSQOL音频质量感知客观、完整参考指标，分音频、语音两种模式     |        |  [github](https://github.com/google/visqol)   |
@@ -691,7 +674,6 @@
 |   pdf文档信息抽取    |        |  [github](https://github.com/jstockwin/py-pdf-parser)   |
 |PDFMiner     |     PDFMiner能获取页面中文本的准确位置，以及字体或行等其他信息。它还有一个PDF转换器，可以将PDF文件转换成其他文本格式(如HTML)。还有一个可扩展的解析器PDF，可以用于文本分析以外的其他用途。   |  [link](https://github.com/euske/pdfminer)  |
 |  PyPDF2      |    PyPDF 2是一个python PDF库，能够分割、合并、裁剪和转换PDF文件的页面。它还可以向PDF文件中添加自定义数据、查看选项和密码。它可以从PDF检索文本和元数据，还可以将整个文件合并在一起。    |  [link](https://github.com/mstamy2/PyPDF2)   |
-|   PyPDF2     |     PyPDF 2是一个python PDF库，能够分割、合并、裁剪和转换PDF文件的页面。它还可以向PDF文件中添加自定义数据、查看选项和密码。它可以从PDF检索文本和元数据，还可以将整个文件合并在一起。  |   [link](https://github.com/mstamy2/PyPDF2)  |
 |    ReportLab   |      ReportLab能快速创建PDF 文档。经过时间证明的、超好用的开源项目，用于创建复杂的、数据驱动的PDF文档和自定义矢量图形。它是免费的，开源的，用Python编写的。该软件包每月下载5万多次，是标准Linux发行版的一部分，嵌入到许多产品中，并被选中为Wikipedia的打印/导出功能提供动力。  | [link](https://www.reportlab.com/opensource/)   |
 |    SIMPdfPython写的简单PDF文件文字编辑器    |        |   [github](https://github.com/shashanoid/Simpdf)  |
 |pdf-diff |PDF文件diff工具 可显示两个pdf文档的差别| [github](https://github.com/serhack/pdf-diff)|
@@ -772,9 +754,6 @@
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :---  |          :--- |
-|   高效模糊搜索工具     |        |  [github](https://github.com/Yggdroot/LeaderF)   |
-|  面向各语种/任务的BERT模型大列表/搜索引擎      |        |    [link](https://bertlang.uniboc.coni.it) |
-|    Deepmatch针对推荐、广告和搜索的深度匹配模型库    |        |   [github](https://github.com/shenweichen/DeepMatch)  |
 |   allennlp阅读理解支持多种数据和模     |        |  [github](https://github.com/allenai/allennlp-reading-comprehension)   |
 
 
@@ -896,7 +875,6 @@
 |    nlp4han    |  中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检    |   [github](https://github.com/kidden/nlp4han)  |
 |    仇恨言论检测进展    |        |   [link](https://ai.facebook.com/blog/ai-advances-to-better-detect-hate-speech)  |
 |   基于Pytorch的Bert应用    |    包括命名实体识别、情感分析、文本分类以及文本相似度等    |  [github](https://github.com/rsanshierli/EasyBert)   |
-|    nlp4han中文自然语言处理工具集    |   断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查     |   [github](https://github.com/kidden/nlp4han)  |
 |    一些关于自然语言的基本模型    |        |  [github](https://github.com/lpty/nlp_base)   |
 |     用BERT进行序列标记和文本分类的模板代码   |        |  [github](https://github.com/yuanxiaosc/BERT-for-Sequence-Labeling-and-Text-Classification)|
 |   jieba_fast 加速版的jieba     |        |  [github](https://github.com/deepcs233/jieba_fast)   |
@@ -958,7 +936,6 @@
 |      NLP任务示例项目代码集  |        |   [github](https://github.com/explosion/projects)  |
 |     2019年NLP亮点回顾   |        |   [download](https://pan.baidu.com/s/1h5gEPUhvY1HkUVc32eeX4w)  |
 |   nlp-recipes微软出品--自然语言处理最佳实践和范例     |        |   [github](https://github.com/microsoft/nlp-recipes)  |
-|    面向深度学习研究人员的自然语言处理实例教程    |        |   [github](https://github.com/graykode/nlp-tutorial)  |
 |   Transfer Learning in Natural Language Processing (NLP)     |        |    [youtube](https://www.youtube.com/watch?v=ly0TRNr7I_M) |
 |《机器学习系统》图书|  |  [link](https://openmlsys.github.io/)  [github](https://github.com/fighting41love/openmlsys-zh) |
 
