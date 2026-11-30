@@ -662,7 +662,7 @@
 |    Parakeet基于PaddlePaddle的文本-语音合成    |        |   [github](https://github.com/PaddlePaddle/Parakeet)  |
 |     (Java)准确的语音自然语言检测库   |        |   [github](https://github.com/pemistahl/lingua)  |
 |   CoVoSTFacebook发布的多语种语音-文本翻译语料库     |        |   [github](https://github.com/facebookresearch/covost)  |
-|   TensorFlow 2 实现的文本语音合成     |        |   [github](https://github.com/as-ideas/TransformerTTS)  |
+|   TensorFlow 2 实现的文本语音合成     |        |   [github](https://github.com/TartuNLP/TransformerTTS)  |
 |    Python音频特征提取包    |        |  [github](https://github.com/novoic/surfboard)   |
 |   ViSQOL音频质量感知客观、完整参考指标，分音频、语音两种模式     |        |  [github](https://github.com/google/visqol)   |
 |    zhrtvc    |     好用的中文语音克隆兼中文语音合成系统     |  [github](https://github.com/KuangDD/zhrtvc)  |
@@ -754,7 +754,7 @@
 |   国内固话号码正则表达式    |      [0-9-()（）]{7,18}  |    |
 |   用户名正则表达式    |  [A-Za-z0-9_\-\u4e00-\u9fa5]+      |    |
 |    国内电话号码正则匹配（三大运营商+虚拟等）    |        |   [github](https://github.com/VincentSit/ChinaMobilePhoneNumberRegex)  |
-|     正则表达式教程   |        |  [github](https://github.com/ziishaned/learn-regex/blob/master/translations/README-cnmd)   |
+|     正则表达式教程   |        |  [github](https://github.com/ziishaned/learn-regex/blob/master/translations/README-cn.md)   |
 
 
 # 文本检索
@@ -884,7 +884,7 @@
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :---  |          :--- |
-|  langid     |   97种语言检测     |  [https://github.com/saffsd/langid.py](https://github.com/saffsd/langid.py)  |
+|  langid     |   97种语言检测     |  [github](https://github.com/saffsd/langid.py)  |
 |   langdetect    |   语言检测     |  [https://code.google.com/archive/p/language-detection/](https://code.google.com/archive/p/language-detection/)  |
 
 # 综合工具
