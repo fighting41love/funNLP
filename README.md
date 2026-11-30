@@ -600,7 +600,7 @@
 |   基于最新版本rasa搭建的对话系统     |        |   [github](https://github.com/GaoQ1/rasa_chatbot_cn)  |
 |   基于金融-司法领域(兼有闲聊性质)的聊天机器人     |        |   [github](https://github.com/charlesXu86/Chatbot_CN)  |
 |    端到端的封闭域对话系统    |        |  [github](https://github.com/cdqa-suite/cdQA)   |
-|     MiningZhiDaoQACorpus    |    580万百度知道问答数据挖掘项目，百度知道问答语料库，包括超过580万的问题，每个问题带有问题标签。基于该问答语料库，可支持多种应用，如逻辑挖掘    |    [github]() |
+|     MiningZhiDaoQACorpus    |    580万百度知道问答数据挖掘项目，百度知道问答语料库，包括超过580万的问题，每个问题带有问题标签。基于该问答语料库，可支持多种应用，如逻辑挖掘    |    [github](https://github.com/awesome-archive/MiningZhiDaoQACorpus) |
 |   用于中文闲聊的GPT2模型GPT2-chitchat     |        |    [github](https://github.com/yangjianxin1/GPT2-chitchat) |
 |    基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)    |        |   [github](https://github.com/JasonForJoy/Leaderboards-for-Multi-Turn-Response-Selection)  |
 |   微软对话机器人框架     |        |    [github](https://github.com/microsoft/botframework) |
