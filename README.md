@@ -148,7 +148,7 @@
 |DecryptPrompt|总结Prompt&LLM论文，开源数据&模型，AIGC应用|[github](https://github.com/DSXiangLi/DecryptPrompt)|
 |   SmartGPT    |   旨在为大型语言模型(尤其是GPT-3.5和GPT-4)提供完成复杂任务的能力，通过将它们分解成更小的问题，并使用互联网和其他外部来源收集信息。特点包括模块化设计，易于配置，以及对插件的高度支持。SmartGPT的运作基于"Autos"的概念，包括"Runner"和"Assistant"两种类型，都配有处理计划、推理和任务执行的LLM代理。此外，SmartGPT还具有内存管理系统，以及可以定义各种命令的插件系统     |  [github-SmartGPT](https://github.com/Cormanz/smartgpt)  |
 | OpenGPT      |   用于创建基于指令的数据集并训练对话领域专家大型语言模型(LLMs)的框架。已经成功应用于训练健康护理对话模型NHS-LLM，利用来自英国国家卫生服务体系(NHS)网站的数据，生成了大量的问答对和独特对话  |          [github-OpenGPT](https://github.com/CogStack/OpenGPT) |
-|   PaLM 2技术报告   |   Google最新发布PaLM 2，一种新的语言模型，具有更好的多语言和推理能力，同时比其前身PaLM更节省计算资源。PaLM 2综合了多项研究进展，包括计算最优的模型和数据规模、更多样化和多语言的数据集、以及更有效的模型架构和目标函数。PaLM 2在多种任务和能力上达到了最先进的性能，包括语言水平考试、分类和问答、推理、编程、翻译和自然语言生成等。PaLM 2还展示了强大的多语言能力，能够处理数百种语言，并在不同语言之间进行翻译和解释。PaLM 2还考虑了负责任的使用问题，包括推理时控制毒性、减少记忆化、评估潜在的伤害和偏见等    |    [PaLM 2 Technical Report](https://ai.google/static/documents/palm2techreport.pdf)   |
+|   PaLM 2技术报告   |   Google最新发布PaLM 2，一种新的语言模型，具有更好的多语言和推理能力，同时比其前身PaLM更节省计算资源。PaLM 2综合了多项研究进展，包括计算最优的模型和数据规模、更多样化和多语言的数据集、以及更有效的模型架构和目标函数。PaLM 2在多种任务和能力上达到了最先进的性能，包括语言水平考试、分类和问答、推理、编程、翻译和自然语言生成等。PaLM 2还展示了强大的多语言能力，能够处理数百种语言，并在不同语言之间进行翻译和解释。PaLM 2还考虑了负责任的使用问题，包括推理时控制毒性、减少记忆化、评估潜在的伤害和偏见等    |    [PaLM 2 Technical Report](https://arxiv.org/abs/2305.10403)   |
 |   DB-GPT   |    于vicuna-13b和FastChat的开源实验项目，采用了langchain和llama-index技术进行上下文学习和问答。项目完全本地化部署，保证数据的隐私安全，能直接连接到私有数据库处理私有数据。其功能包括SQL生成、SQL诊断、数据库知识问答等   |   [github-DB-GPT](https://github.com/csunny/DB-GPT)     |
 |  Transformers相关文献资源大列表    |   包含了各种各样的Transformer模型，例如BERT、GPT、Transformer-XL等，这些模型已经在许多自然语言处理任务中得到了广泛应用。此外，该列表还提供了这些模型的相关论文和代码链接，为自然语言处理领域的研究人员和开发者提供了很好的参考资源    |   [github](https://github.com/abacaj/awesome-transformers)    |
 |   GPT-4终极指南   |    一份关于如何使用GPT3和GPT4的指南，其中包括100多个资源，可以帮助学习如何用它来提高生活效率。包括如何学习ChatGPT基础知识、如何学习ChatGPT高级知识、如何在语言学习中使用GPT-3、如何在教学中使用GPT-3、如何使用GPT-4等，还提供了如何升级到ChatGPT+计划以使用GPT-4以及如何免费使用GPT-4的方法等内容。同时，还提供了如何在业务、生产力、受益、金钱等方面使用ChatGPT的指南   |   [link](https://doc.clickup.com/37456139/d/h/13q28b-324/e2a22b0c164b1f9)    |
@@ -195,7 +195,7 @@
 |   ChatGLM Efficient Tuning   |  基于 PEFT 的高效 ChatGLM 微调     |   [github](https://github.com/hiyouga/ChatGLM-Efficient-Tuning)    |
 |  Dolly介绍    |       |   [news](https://www.databricks.com/blog/2023/03/24/hello-dolly-democratizing-magic-chatgpt-open-models.html)    |
 |  Baize：一种对自聊天数据进行参数高效调优的开源聊天模型    |   Baize是一个开源的聊天模型，可以进行多轮对话。它是通过使用ChatGPT自我对话生成高质量的多轮聊天语料库，并使用参数高效调整来增强LLaMA（一个开源的大型语言模型）而创建的。Baize模型在具有最小潜在风险的情况下表现出良好的多轮对话性能。它可以在单个GPU上运行，使更广泛的研究人员可以使用它。Baize模型和数据仅用于研究目的。    |    [论文地址](arxiv.org/abs/2304.01196)[源码地址](https://github.com/project-baize/baize)   |
-|   GPTrillion--未找到开源代码   |  包含1.5万亿（1.5T）参数的大模型GPTrillion开源了，号称是目前世界上最大的开源LLM    |    [google_doc](https://docs.google.com/document/d/1i9PivZcF9q2kQNBL-SurK_Hs5nFw24zGEWNcFrONCdo/edit)   |
+|   GPTrillion--未找到开源代码   |  包含1.5万亿（1.5T）参数的大模型GPTrillion开源了，号称是目前世界上最大的开源LLM    |    [google_doc](https://web.archive.org/web/20230404032854/https://docs.google.com/document/d/1i9PivZcF9q2kQNBL-SurK_Hs5nFw24zGEWNcFrONCdo/edit)   |
 |Cerebras-GPT-13B(可商用)||[hugging_face](https://huggingface.co/cerebras/Cerebras-GPT-13B)|
 |Chinese-ChatLLaMA|中文ChatLLaMA对话模型；预训练/指令微调数据集，基于 TencentPretrain 多模态预训练框架构建，支持简繁体中文、英文、日文等多语言|[github](https://github.com/ydli-ai/Chinese-ChatLLaMA)|
 |Lit-LLaMA|基于Apache 2.0许可证完全开源的LLaMA独立实现，建立在nanoGPT之上，旨在解决原始LLaMA代码采用GPL许可证的限制，以实现更广泛的学术和商业应用|[github](https://github.com/Lightning-AI/lit-llama)|
@@ -232,7 +232,7 @@
 |LLM Accelerator|让基础大模型更聪明的LLM Accelerator来了！基础大模型正在诸多应用中发挥着日益重要的作用。大多数大语言模型的训练都是采取自回归的方式进行生成，虽然自回归模型生成的文本质量有所保证，但却导致了高昂的推理成本和长时间的延迟。由于大模型的参数量巨大、推理成本高，因此如何在大规模部署大模型的过程中降低成本、减小延迟是一个关键课题。针对此问题，微软亚洲研究院的研究员们提出了一种使用参考文本无损加速大语言模型推理的方法 LLM Accelerator，在大模型典型的应用场景中可以取得两到三倍的加速。|[blog](https://weibo.com/ttarticle/p/show?id=2309404902475139252775)|
 |大语言模型（LLM）微调技术笔记||[github](https://github.com/ninehills/ninehills.github.io/issues/92)|
 |PyLLMs|简洁的 Python 库，用于连接各种 LLM(OpenAI、Anthropic、Google、AI21、Cohere、Aleph Alpha、HuggingfaceHub)，内置模型性能基准。非常适合快速原型设计和评估不同模型，具有以下特点：通过少量代码连接顶级 LLM；响应元数据包括处理的Token、成本和延迟，对各个模型进行标准化；支持多模型：同时从不同模型获取补全；LLM 基准：评估模型的质量、速度和成本|[github](https://github.com/kagisearch/pyllms)|
-|用混合精度加速大型语言模型|通过使用低精度浮点数运算，可以将训练和推断速度提升多达3倍，同时不影响模型准确性|[blog](https://sebastianraschka.com/blog/2023/llm-mixed-precision.html)|
+|用混合精度加速大型语言模型|通过使用低精度浮点数运算，可以将训练和推断速度提升多达3倍，同时不影响模型准确性|[blog](https://web.archive.org/web/20230613234217/https://sebastianraschka.com/blog/2023/llm-mixed-precision.html)|
 |新的LLM训练方法 Federate|杜克大学和微软一起发布了一个新的LLM训练方法 Federated GPT，这个训练方法是将原本中心化的训练方法分散到不同的边缘设备里面（edge device），然后训练完成后，再上传到中心去将各子模型合并。|[github](https://github.com/JayZhang42/FederatedGPT-Shepherd)|
 
 # 提示工程
@@ -301,7 +301,7 @@
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :----   |          :--- |
-|   LLM模型安全研究   |       |   [link](https://www.docdroid.net/KfwKd1y/llm-redteaming-pdf)    |
+|   LLM模型安全研究   |       |   [link](https://web.archive.org/web/20230426161155/https://www.docdroid.net/KfwKd1y/llm-redteaming-pdf)    |
 |  Chatbot Injections & Exploit    | 收集了一些Chatbot注入和漏洞的例子，以帮助人们了解Chatbot的潜在漏洞和脆弱性。注入和攻击的方式包括命令注入、字符编码、社交工程、表情符号、Unicode等。仓库提供了一些示例，其中一些包括可用于攻击Chatbot的表情符号列表      | [github](https://github.com/Cranot/chatbot-injections-exploits)      |
 |   GPTSecurity   |    一个涵盖了前沿学术研究和实践经验分享的社区，集成了生成预训练 Transformer（GPT）、人工智能生成内容（AIGC）以及大型语言模型（LLM）等安全领域应用的知识。在这里，您可以找到关于GPT/AIGC/LLM最新的研究论文、博客文章、实用的工具和预设指令（Prompts）。   |   [github](https://github.com/mo-xiaoxi/GPTSecurity)    |
 
@@ -373,11 +373,10 @@
 |   中文谣言数据库    |        |  [github](https://github.com/thunlp/Chinese_Rumor_Dataset)   |
 |     CLUEDatasetSearch    |   中英文NLP数据集搜索所有中文NLP数据集，附常用英文NLP数据集     |   [github](https://github.com/CLUEbenchmark/CLUEDatasetSearch)  |
 |    多文档摘要数据集    |        |  [github](https://github.com/complementizer/wcep-mds-dataset)   |
-|    让人人都变得“彬彬有礼”礼貌迁移任务   |  在保留意义的同时将非礼貌语句转换为礼貌语句，提供包含139M + 实例的数据集       |   [paper and code](https://arxiv.org/abs/200414257)  |
+|    让人人都变得“彬彬有礼”礼貌迁移任务   |  在保留意义的同时将非礼貌语句转换为礼貌语句，提供包含139M + 实例的数据集       |   [paper and code](https://arxiv.org/abs/2004.14257)  |
 |    粤语/英语会话双语语料库    |        |   [github](https://github.com/khiajohnson/SpiCE-Corpus)  |
 |     中文NLP数据集列表   |        |   [github](https://github.com/OYE93/Chinese-NLP-Corpus)  |
 |   类人名/地名/组织机构名的命名体识别数据集     |        |  [github](https://github.com/LG-1/video_music_book_datasets)  |
-|    中文语言理解测评基准    |    包括代表性的数据集&基准模型&语料库&排行榜   |   [github](https://github.com/brightmart/ChineseGLUE)  |
 |    OpenCLaP多领域开源中文预训练语言模型仓库    |   民事文书、刑事文书、百度百科 |    [github](https://github.com/thunlp/OpenCLaP) |
 |   中文全词覆盖BERT及两份阅读理解数据     |      DRCD数据集：由中国台湾台达研究院发布，其形式与SQuAD相同，是基于繁体中文的抽取式阅读理解数据集。<br>CMRC 2018数据集:哈工大讯飞联合实验室发布的中文机器阅读理解数据。根据给定问题，系统需要从篇章中抽取出片段作为答案，形式与SQuAD相同。|    [github](https://github.com/ymcui/Chinese-BERT-wwm) |
 |  Dakshina数据集     |    十二种南亚语言的拉丁/本地文字平行数据集合     |   [github](https://github.com/google-research-datasets/dakshina)  |
@@ -422,7 +421,6 @@
 |   HarvestText     |   领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）     |   [github](https://github.com/blmoistawinde/HarvestText)   |
 |    word2word    |    方便易用的多语言词-词对集62种语言/3,564个多语言对    |   [github](https://github.com/Kyubyong/word2word)  |
 |   多音字词典数据及代码     |        |  [github](https://github.com/mozillazg/phrase-pinyin-data)   |
-|    汉字、词语、成语查询接口    |        |   [github](https://github.com/netnr/zidian/tree/206028e5ce9a608afc583820df8dc2d1d4b61781)  |
 |    103976个英语单词库包    |    （sql版，csv版，Excel版）    |  [github](https://github.com/1eez/103976)   |
 |    英文脏话大列表    |        |   [github](https://github.com/zacanger/profane-words)  |
 |      词语拼音数据  |        |   [github](https://github.com/mozillazg/phrase-pinyin-data)  |
@@ -436,7 +434,6 @@
 |    基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧    |        |    [github](https://github.com/liuhuanyong/WordMultiSenseDisambiguation) |
 |   Tokenizer快速、可定制的文本词条化库     |        |   [github](https://github.com/OpenNMT/Tokenizer)  |
 |   Tokenizers     |  注重性能与多功能性的最先进分词器      |    [github](https://github.com/huggingface/tokenizers)|
-|    通过同义词替换实现文本“变脸”    |        |    [github](https://github.com/paubric/python-sirajnet) |
 |    token2index与PyTorch/Tensorflow兼容的强大轻量词条索引库    |        |  [github](https://github.com/Kaleidophon/token2index)   |
 |    繁简体转换    |        |   [github](https://github.com/berniey/hanziconv)  |
 | 粤语NLP工具|       |   [github](https://github.com/jacksonllee/pycantonese)|
@@ -538,8 +535,6 @@
 |     medical_NER - 中文医学知识图谱命名实体识别   |        |    [github](https://github.com/pumpkinduo/KnowledgeGraph_NER) |
 |   知识图谱相关学习资料/数据集/工具资源大列表     |        |  [github](https://github.com/totogo/awesome-knowledge-graph)   |
 |    LibKGE面向可复现研究的知识图谱嵌入库    |        |  [github](https://github.com/uma-pi1/kge)   |
-|   基于mongodb存储的军事领域知识图谱问答项目    |    包括飞行器、太空装备等8大类，100余小类，共计5800项的军事武器知识库，该项目不使用图数据库进行存储，通过jieba进行问句解析，问句实体项识别，基于查询模板完成多类问题的查询，主要是提供一种工业界的问答思想demo。    |   [github](https://github.com/liuhuanyong/QAonMilitaryKG)  |
-|     京东商品知识图谱   |        |   [github](https://github.com/liuhuanyong/ProductKnowledgeGraph)  |
 |    基于远监督的中文关系抽取    |        |    [github](https://github.com/xiaolalala/Distant-Supervised-Chinese-Relation-Extraction) |
 |  基于医药知识图谱的智能问答系统      |        |   [github](https://github.com/YeYzheng/KGQA-Based-On-medicine) |
 |    BLINK最先进的实体链接库    |        |   [github](https://github.com/facebookresearch/BLINK)  |
@@ -606,7 +601,6 @@
 |   微软对话机器人框架     |        |    [github](https://github.com/microsoft/botframework) |
 |      chatbot-list  |   行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍    |  [github](https://github.com/lizhe2004/chatbot-list)   |
 |     Chinese medical dialogue data 中文医疗对话数据集   |        |   [github](https://github.com/Toyhom/Chinese-medical-dialogue-data)  |
-|    一个大规模医疗对话数据集    |   包含110万医学咨询，400万条医患对话    |    [github](https://github.com/UCSD-AI4H/Medical-Dialogue-System) |
 |    大规模跨领域中文任务导向多轮对话数据集及模型CrossWOZ    |        |  [paper & data](https://arxiv.org/pdf/200211893pdf)   |
 |   开源对话式信息搜索平台     |        |    [github](https://github.com/microsoft/macaw) |
 |      情境互动多模态对话挑战2020(DSTC9 2020)  |        |  [github](https://github.com/facebookresearch/simmc)   |
@@ -616,7 +610,7 @@
 |    端到端的封闭域对话系统    |        |   [github](https://github.com/cdqa-suite/cdQA)  |
 |   Amazon发布基于知识的人-人开放领域对话数据集     |        |   [github](https://github.com/alexa/alexa-prize-topical-chat-dataset/)  |
 |    基于百度webqa与dureader数据集训练的Albert Large QA模型    |        |   [github](https://github.com/wptoux/albert-chinese-large-webqa/tree/master)  |
-|   CommonsenseQA面向常识的英文QA挑战     |        |   [link](https://www.tau-nlp.org/commonsenseqa)  |
+|   CommonsenseQA面向常识的英文QA挑战     |        |   [link](https://huggingface.co/datasets/tau/commonsense_qa)  |
 |   MedQuAD(英文)医学问答数据集     |        |  [github](https://github.com/abachaa/MedQuAD)   |
 |    基于Albert、Electra，用维基百科文本作为上下文的问答引擎    |        |   [github](https://github.com/renatoviolin/Question-Answering-Albert-Electra)  |
 |   基于14W歌曲知识库的问答尝试    |     功能包括歌词接龙，已知歌词找歌曲以及歌曲歌手歌词三角关系的问答   |    [github](https://github.com/liuhuanyong/MusicLyricChatbot) |
@@ -665,10 +659,6 @@
 |   TensorFlow 2 实现的文本语音合成     |        |   [github](https://github.com/as-ideas/TransformerTTS)  |
 |    Python音频特征提取包    |        |  [github](https://github.com/novoic/surfboard)   |
 |   ViSQOL音频质量感知客观、完整参考指标，分音频、语音两种模式     |        |  [github](https://github.com/google/visqol)   |
-|    zhrtvc    |     好用的中文语音克隆兼中文语音合成系统     |  [github](https://github.com/KuangDD/zhrtvc)  |
-|      aukit    |  好用的语音处理工具箱，包含语音降噪、音频格式转换、特征频谱生成等模块       |  [github](https://github.com/KuangDD/aukit)  |
-|      phkit    |   好用的音素处理工具箱，包含中文音素、英文音素、文本转拼音、文本正则化等模块     |  [github](https://github.com/KuangDD/phkit)   |
-|     zhvoice     |   中文语音语料，语音更加清晰自然，包含8个开源数据集，3200个说话人，900小时语音，1300万字     |  [github](https://github.com/KuangDD/zhvoice)   |
 |   audio面向语音行为检测     |  、二值化、说话人识别、自动语音识别、情感识别等任务的音频标注工具      |  [github](https://github.com/midas-research/audino)   |
 |     深度学习情感文本语音合成   |        |  [github](https://github.com/Emotional-Text-to-Speech/dl-for-emo-tts)   |
 |   Python音频数据增广库     |        |   [github](https://github.com/iver56/audiomentations)  |
@@ -893,7 +883,7 @@
 | :---        |    :---  |          :--- |
 |   jieba    |        |  [jieba](https://github.com/fxsjy/jieba)  |
 |  hanlp     |        |   [hanlp](https://github.com/hankcs/pyhanlp) |
-|    nlp4han    |  中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检    |   [github](https://github.com/kidden/nlp4han)  |
+|    nlp4han    |  中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检    |   [issue](https://github.com/fighting41love/funNLP/issues/101)  |
 |    仇恨言论检测进展    |        |   [link](https://ai.facebook.com/blog/ai-advances-to-better-detect-hate-speech)  |
 |   基于Pytorch的Bert应用    |    包括命名实体识别、情感分析、文本分类以及文本相似度等    |  [github](https://github.com/rsanshierli/EasyBert)   |
 |    nlp4han中文自然语言处理工具集    |   断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查     |   [github](https://github.com/kidden/nlp4han)  |
@@ -940,17 +930,8 @@
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :---  |          :--- |
-|   自然语言处理报告     |        |  [link](https://static.aminer.cn/misc/article/nlppdf)  |
 |    知识图谱报告   |        |   [link](https://www.aminer.cn/research_report/5c3d5a8709%20e961951592a49d?download=true&pathname=knowledgegraphpdf) |
 |   数据挖掘报告   |        |  [link](https://www.aminer.cn/research_report/5c3d5a5cecb160952fa10b76?download=true&pathname=dataminingpdf)  |
-|   自动驾驶报告    |        |  [link](https://static.aminer.cn/misc/article/selfdrivingpdf)  |
-|   机器翻译报告    |        |  [link](https://static.aminer.cn/misc/article/translationpdf)  |
-|    区块链报告   |        |  [link](https://static.aminer.cn/misc/article/blockchain_publicpdf)  |
-|   机器人报告    |        | [link](https://static.aminer.cn/misc/article/robotics_betapdf)   |
-|   计算机图形学报告    |        |  [link](https://static.aminer.cn/misc/article/cgpdf)  |
-|  3D打印报告    |        |  [link](https://static.aminer.cn/misc/article/3dpdf)  |
-|   人脸识别报告    |        |  [link](https://static.aminer.cn/misc/article/facerecognitionpdf)  |
-|   人工智能芯片报告    |        |  [link](https://static.aminer.cn/misc/article/aichippdf)  |
 |   cs224n深度学习自然语言处理课程    |        |  [link](http//web.stanford.edu/class/cs224n/) 课程中模型的pytorch实现 [link](https://github.com/DSKSD/DeepNLP-models-Pytorch)   |
 |   面向深度学习研究人员的自然语言处理实例教程     |        |  [github](https://github.com/graykode/nlp-tutorial)  |
 |   《Natural Language Processing》by Jacob Eisenstein     |        |   [github](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notespdf)  |
@@ -991,7 +972,6 @@
 |    构建医疗实体识别的模型 |   包含词典和语料标注，基于python    |  [github](https://github.com/yixiu00001/LSTM-CRF-medical)   |
 |     基于医疗领域知识图谱的问答系统   |        |   [github](https://github.com/zhihao-chen/QASystemOnMedicalGraph) 该repo参考了[github](https://github.com/liuhuanyong/QASystemOnMedicalKG)   |
 |     Chinese medical dialogue data 中文医疗对话数据集   |        |   [github](https://github.com/Toyhom/Chinese-medical-dialogue-data)  |
-|    一个大规模医疗对话数据集    |   包含110万医学咨询，400万条医患对话    |    [github](https://github.com/UCSD-AI4H/Medical-Dialogue-System) |
 |   新冠肺炎相关数据     |  新冠及其他类型肺炎中文医疗对话数据集；清华大学等机构的开放数据源（COVID-19）   | [github](https://www。aminer。cn/data-covid19/)<br>  [github](https://github.com/UCSD-AI4H/COVID-Dialogue) |
 
 
