@@ -1,15 +1,18 @@
-# -*- coding: UTF-8 -*- 
-f = open('30wChinsesSeqDic.txt')
-fout = open('30wdict.txt','a')
+from pathlib import Path
+
+base_dir = Path(__file__).resolve().parent
+source_path = base_dir / "30wChinsesSeqDic.txt"
+output_path = base_dir / "30wdict.txt"
 count = 0
-for line in f:
-	temp = line.strip()
-	temp_list = temp.split(' ')
-	temp_sublist = temp_list[1].split('\t')
-	if len(temp_sublist[1]) > 2:
-		count = count + 1
-		print temp_sublist[1]
-		fout.write(temp_sublist[1] + '\n')
-f.close()
-fout.close()
-#print count
+
+with source_path.open(encoding="gb18030") as source, output_path.open(
+    "a", encoding="utf-8"
+) as output:
+    for line in source:
+        temp_list = line.strip().split(" ")
+        temp_sublist = temp_list[1].split("\t")
+        if len(temp_sublist[1]) > 2:
+            output.write(temp_sublist[1] + "\n")
+            count += 1
+
+print(f"Wrote {count} entries to {output_path.name}")
