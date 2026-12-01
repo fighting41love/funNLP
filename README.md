@@ -683,7 +683,7 @@
 | :---        |    :---  |          :--- |
 |LayoutLM-v3文档理解模型||[github](https://github.com/microsoft/unilm/tree/master/layoutlmv3)|
 |   PyLaia面向手写文档分析的深度学习工具包     |        |   [github](https://github.com/jpuigcerver/PyLaia)  |
-|    单文档非监督的关键词抽取    |        |  [github](https://github.com/LIAAD/yake)   |
+|    单文档非监督的关键词抽取    |        |  [github](https://github.com/INESCTEC/yake)   |
 |      DocSearch免费文档搜索引擎  |        |   [github](https://github.com/algolia/docsearch)  |
 |  fdfgen       |    能够自动创建pdf文档，并填写信息     | [link](https://github.com/ccnmtl/fdfgen)   |
 | pdfx       |   自动抽取出引用参考文献，并下载对应的pdf文件 | [link](https://github.com/metachris/pdfx)   |
@@ -766,7 +766,7 @@
 |    Deepmatch针对推荐、广告和搜索的深度匹配模型库    |        |   [github](https://github.com/shenweichen/DeepMatch)  |
 |    wwsearch是企业微信后台自研的全文检索引擎    |        |   [github](https://github.com/Tencent/wwsearch)  |
 |   aili - the fastest in-memory index in the East 东半球最快并发索引     |        |    [github](https://github.com/UncP/aili) |
-|高效的字符串匹配工具 RapidFuzz|a fast string matching library for Python and C++, which is using the string similarity calculations from FuzzyWuzzy|[github](https://github.com/maxbachmann/rapidfuzz)|
+|高效的字符串匹配工具 RapidFuzz|a fast string matching library for Python and C++, which is using the string similarity calculations from FuzzyWuzzy|[github](https://github.com/rapidfuzz/RapidFuzz)|
 
 # 阅读理解
 
@@ -811,7 +811,7 @@
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :---  |          :--- |
 |   最好的汉字数字(中文数字)-阿拉伯数字转换工具     |        |   [github](https://github.com/Wall-ee/chinese2digits)  |
-|  快速转化「中文数字」和「阿拉伯数字」      |        |    [github](https://github.com/HaveTwoBrush/cn2an) |
+|  快速转化「中文数字」和「阿拉伯数字」      |        |    [github](https://github.com/Ailln/cn2an) |
 |    将自然语言数字串解析转换为整数和浮点数    |        |   [github](https://github.com/jaidevd/numerizer)  |
 
 
@@ -841,7 +841,7 @@
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :---  |          :--- |
-|   GraphbrainAI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断     |        |    [github](https://github.com/graphbrain/graphbrain) |
+|   GraphbrainAI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断     |        |    [github](https://github.com/hyperquest-hq/hyperbase) |
 |    (哈佛)讲因果推理的免费书    |        |  [pdf](https://cdn1sphharvardedu/wp-content/uploads/sites/1268/2019/10/ci_hernanrobins_23oct19pdf)   |
 
 # 可解释自然语言处理
@@ -911,11 +911,11 @@
 |    全面简便的中文 NLP 工具包    |        |   [github](https://github.com/dongrixinyu/JioNLP)  |
 |   工业界常用基于DSSM向量化召回pipeline复现     |        |   [github](https://github.com/wangzhegeek/DSSM-Lookalike)  |
 |    Texthero文本数据高效处理包    |   包括预处理、关键词提取、命名实体识别、向量空间分析、文本可视化等     |  [github](https://github.com/jbesomi/texthero)   |
-|    nlpgnn图神经网络自然语言处理工具箱    |        |  [github](https://github.com/kyzhouhzau/NLPGNN)   |
+|    nlpgnn图神经网络自然语言处理工具箱    |        |  [github](https://github.com/kaiyinzhou/NLPGNN)   |
 |    Macadam   |  以Tensorflow(Keras)和bert4keras为基础，专注于文本分类、序列标注和关系抽取的自然语言处理工具包     |    [github](https://github.com/yongzhuo/Macadam) |
 |    LineFlow面向所有深度学习框架的NLP数据高效加载器    |        |   [github](https://github.com/tofunlp/lineflow)  |
 |Arabica：Python文本数据探索性分析工具包||[github](https://github.com/PetrKorab/Arabica)|
-|Python 压力测试工具：SMSBoom||[github](https://github.com/WhaleFell/SMSBoom)|
+|Python 压力测试工具：SMSBoom||[github](https://github.com/OpenEthan/SMSBoom)|
 
 # 有趣搞笑工具
 
@@ -923,10 +923,10 @@
 | :---        |    :---  |          :--- |
 |   汪峰歌词生成器    |        |  [phunterlau/wangfeng-rnn](https://github.com/phunterlau/wangfeng-rnn)  |
 |  女友 情感波动分析     |        |  [github](https://github.com/CasterWx/python-girlfriend-mood/)  |
-|   NLP太难了系列    |        |   [github](https://github.com/fighting41love/hardNLP)  |
+|   NLP太难了系列    |        |   [github](https://github.com/fighting41love/hardNLU)  |
 |  变量命名神器     |        |  [github](https://github.com/unbug/codelf) [link](https://unbug.github.io/codelf/)  |
 |     图片文字去除，可用于漫画翻译   |        |  [github](https://github.com/yu45020/Text_Segmentation_Image_Inpainting)   |
-|     CoupletAI - 对联生成   |   基于CNN+Bi-LSTM+Attention 的自动对对联系统     |  [github](https://github.com/WiseDoge/CoupletAI)   |
+|     CoupletAI - 对联生成   |   基于CNN+Bi-LSTM+Attention 的自动对对联系统     |  [github](https://github.com/liuslnlp/CoupletAI)   |
 |   用神经网络符号推理求解复杂数学方程     |        |    [github](https://ai.facebook.com/blog/using-neural-networks-to-solve-advanced-mathematics-equations/) |
 |   基于14W歌曲知识库的问答机器人    |     功能包括歌词接龙，已知歌词找歌曲以及歌曲歌手歌词三角关系的问答   |    [github](https://github.com/liuhuanyong/MusicLyricChatbot) |
 |    COPE - 格律诗编辑程序    |        |  [github](https://github.com/LingDong-/cope)   |
