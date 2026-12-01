@@ -222,13 +222,13 @@
 |   用Alpaca-LoRA微调ChatGPT类模型   |       |  [link](https://replicate.com/blog/fine-tune-alpaca-with-lora)     |
 |  LMFlow    |   可扩展、方便有效的工具箱，用于微调大型机器学习模型    |   [github](https://github.com/OptimalScale/LMFlow)    |
 |闻达：大型语言模型调用平台|目前支持chatGLM-6B、chatRWKV、chatYuan和chatGLM-6B模型下的chatPDF（自建知识库查找）' |[github](https://github.com/l15y/wenda)|
-|Micro Agent|小型自主智能体开源项目，由LLM(OpenAI GPT-4)提供动力，可以为你编写软件，只需设置一个“目的”，让它自己工作|[github](https://github.com/pHaeusler/micro-agent )|
+|Micro Agent|小型自主智能体开源项目，由LLM(OpenAI GPT-4)提供动力，可以为你编写软件，只需设置一个“目的”，让它自己工作|[github](https://github.com/pHaeusler/micro-agent)|
 |Llama-X|开源的学术研究项目，通过社区共同努力，逐步将LLaMA的性能提高到SOTA LLM水平，节省重复工作，共同创造更多、更快的增量|[github](https://github.com/AetherCortex/Llama-X)|
 |Chinese-LLaMA-Alpaca|中文LLaMA&Alpaca大语言模型+本地部署 (Chinese LLaMA & Alpaca LLMs) - 开源了经过中文文本数据预训练的中文LLaMA大模型；开源了进一步经过指令精调的中文Alpaca大模型；快速地使用笔记本电脑（个人PC）本地部署和体验量化版大模型| [github](https://github.com/ymcui/Chinese-LLaMA-Alpaca) |
 |Efficient Alpaca|基于LLaMA实现的开源项目，旨在通过微调 LLaMA-7B模型在资源消耗更少、推理速度更快、更适合研究者使用方面提高Stanford Alpaca的性能|[github](https://github.com/dropreg/efficient_alpaca)|
 |ChatGLM-6B-Slim|裁减掉20K图片Token的ChatGLM-6B，完全一样的性能，占用更小的显存| [github](https://github.com/silverriver/ChatGLM-6B-Slim) |
-|Chinese-Vicuna|一个中文低资源的llama+lora方案| [github](https://github.com/Facico/Chinese-Vicuna ) |
-|Alpaca-LoRA|用LoRA在消费级硬件上复现斯坦福Alpaca的结果|[github](https://ggithub.com/official-elinas/alpaca-lora-optimized)|
+|Chinese-Vicuna|一个中文低资源的llama+lora方案| [github](https://github.com/Facico/Chinese-Vicuna) |
+|Alpaca-LoRA|用LoRA在消费级硬件上复现斯坦福Alpaca的结果|[github](https://github.com/official-elinas/alpaca-lora-optimized)|
 |LLM Accelerator|让基础大模型更聪明的LLM Accelerator来了！基础大模型正在诸多应用中发挥着日益重要的作用。大多数大语言模型的训练都是采取自回归的方式进行生成，虽然自回归模型生成的文本质量有所保证，但却导致了高昂的推理成本和长时间的延迟。由于大模型的参数量巨大、推理成本高，因此如何在大规模部署大模型的过程中降低成本、减小延迟是一个关键课题。针对此问题，微软亚洲研究院的研究员们提出了一种使用参考文本无损加速大语言模型推理的方法 LLM Accelerator，在大模型典型的应用场景中可以取得两到三倍的加速。|[blog](https://weibo.com/ttarticle/p/show?id=2309404902475139252775)|
 |大语言模型（LLM）微调技术笔记||[github](https://github.com/ninehills/ninehills.github.io/issues/92)|
 |PyLLMs|简洁的 Python 库，用于连接各种 LLM(OpenAI、Anthropic、Google、AI21、Cohere、Aleph Alpha、HuggingfaceHub)，内置模型性能基准。非常适合快速原型设计和评估不同模型，具有以下特点：通过少量代码连接顶级 LLM；响应元数据包括处理的Token、成本和延迟，对各个模型进行标准化；支持多模型：同时从不同模型获取补全；LLM 基准：评估模型的质量、速度和成本|[github](https://github.com/kagisearch/pyllms)|
@@ -244,7 +244,7 @@
 |  Prompts 精选 - ChatGPT 使用指南    |   ChatGPT 使用指南，提升 ChatGPT 可玩性和可用性    |  [github](https://github.com/yzfly/wonderful-prompts)     |
 |   非官方的ChatGPT资源聚合列表，旨在汇总使用ChatGPT   |    旨在汇总使用ChatGPT的应用、Web应用、浏览器扩展、CLI工具、机器人、集成、软件包、文章等资源   |   [github](https://github.com/sindresorhus/awesome-chatgpt)    |
 | Snack Prompt：ChatGPT Prompt提示分享社区   |       |    [link](https://snackprompt.com/)   |
-|   ChatGPT提问技巧   |  如何向 ChatGPT 提问以获得高质量答案：提示技巧工程完全指南     |   [github](https://github.com/ORDINAND/The-Art-of-Asking-ChatGPT-for-High-Quality-Answers-A-complete-Guide-to-Prompt-Engineering-Technique )    |
+|   ChatGPT提问技巧   |  如何向 ChatGPT 提问以获得高质量答案：提示技巧工程完全指南     |   [github](https://github.com/ORDINAND/The-Art-of-Asking-ChatGPT-for-High-Quality-Answers-A-complete-Guide-to-Prompt-Engineering-Technique)    |
 |   rompt-Engineering-Guide-Chinese - 提示工程师指南   |     源自英文版，但增加了AIGC的prompt部分  |   [github](https://github.com/wangxuqi/Prompt-Engineering-Guide-Chinese)    |
 |  OpenPrompt    |  一个开放的共享Prompt社区，大家一起推荐好用的prompt     |  [github](https://github.com/timqian/openprompt.co)     |
 |  GPT-Prompts    |    教你如何用GPT生成Prompts   | [github](https://github.com/jesselau76/GPT-Prompts)      |
@@ -258,7 +258,7 @@
 |  Auto-evaluator   |  文档问答的自动评估 ；、     |  [github](https://github.com/langchain-ai/auto-evaluator)    |
 |   PDF GP   |   一个基于 GPT 实现的开源 PDF 文档聊天方案,主要实现以下功能：跟 PDF 文档进行一对一对话；自动切割内容，并使用强大的深度平均网络编码器来生成嵌入；对 PDF 内容执行语义搜索，并将最相关的嵌入传递给 Open AI；自定义逻辑，生成更精确的响应信息，速度要比 OpenAI 的快。    |    [github](https://github.com/bhaskatripathi/pdfGPT)   |
 |Redis-LLM-Document-Chat|用LlamaIndex、Redis和OpenAI与PDF文档进行交互，包含一个Jupyter笔记本，演示了如何使用Redis作为向量数据库来存储和检索文档向量，还展示了如何使用LlamaIndex在文档中执行语义搜索，以及如何利用OpenAI提供类似聊天机器人的体验|[github](https://github.com/RedisVentures/LLM-Document-Chat)|
-|doc-chatbot|GPT-4 + Pinecone + LangChain + MongoDB实现的文档聊天机器人，可多文件、多话题和多窗口聊天，聊天历史由MongoDB保存|[github](https://github.com/dissorial/doc-chatbot )|
+|doc-chatbot|GPT-4 + Pinecone + LangChain + MongoDB实现的文档聊天机器人，可多文件、多话题和多窗口聊天，聊天历史由MongoDB保存|[github](https://github.com/dissorial/doc-chatbot)|
 |document.ai|基于向量数据库与GPT3.5的通用本地知识库方案(A universal local knowledge base solution based on vector database and GPT3.5)|[github](https://github.com/GanymedeNil/document.ai)|
 |DocsGPT|DocsGPT是一种尖端的开源解决方案，可以简化在项目文档中查找信息的过程。通过集成强大的GPT模型，开发人员可以轻松地提出关于项目的问题并获得准确的答案。|[github](https://github.com/arc53/DocsGPT)|
 |ChatGPT Retrieval Plugin|ChatGPT检索插件存储库提供了一种灵活的解决方案，可以使用自然语言查询对个人或组织文档进行语义搜索和检索。|[github](https://github.com/openai/chatgpt-retrieval-plugin)|
@@ -485,7 +485,7 @@
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :---  |          :--- |
-|   时间抽取   |    已集成到 python package [cocoNLP](https://github.com/fighting41love/cocoNLP)中，欢迎试用    | [java version]( https://github.com/shinyke/Time-NLP)<br>[python version](https://github.com/zhanzecheng/Time_NLP) |
+|   时间抽取   |    已集成到 python package [cocoNLP](https://github.com/fighting41love/cocoNLP)中，欢迎试用    | [java version](https://github.com/shinyke/Time-NLP)<br>[python version](https://github.com/zhanzecheng/Time_NLP) |
 |    神经网络关系抽取 pytorch    |    暂不支持中文     |    [github](https://github.com/ShulinCao/OpenNRE-PyTorch)    |
 |    基于bert的命名实体识别 pytorch    |  暂不支持中文      |   [github](https://github.com/Kyubyong/bert_ner)     |
 |   关键词(Keyphrase)抽取包 pke     |        |   [github](https://github.com/boudinfl/pke)     |
