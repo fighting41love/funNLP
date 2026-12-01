@@ -130,13 +130,13 @@
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :----   |          :--- |
-|   ChatALL：可以同时与多个AI聊天机器人（含清华、讯飞的产品）    |    可以同时与多个AI聊天机器人（如ChatGPT、Bing Chat、Bard、Alpaca、Vincuna、Claude、ChatGLM、MOSS、iFlytek Spark、ERNIE等）进行对话的工具。它可以并行发送提示给不同的AI机器人，帮助用户找到最好的回答   |  [github-ChatALL](https://github.com/sunner/ChatALL)  |
+|   ChatALL：可以同时与多个AI聊天机器人（含清华、讯飞的产品）    |    可以同时与多个AI聊天机器人（如ChatGPT、Bing Chat、Bard、Alpaca、Vincuna、Claude、ChatGLM、MOSS、iFlytek Spark、ERNIE等）进行对话的工具。它可以并行发送提示给不同的AI机器人，帮助用户找到最好的回答   |  [github-ChatALL](https://github.com/ai-shifu/ChatALL)  |
 |  Chatbot Arena    |  实际场景用Elo rating对 LLM 进行基准测试 - 介绍了 Chatbot Arena，一种针对大型语言模型 (LLM) 的基准平台，采用匿名、随机的方式进行对抗评测，评测方式基于国际象棋等竞技游戏中广泛使用的 Elo rating system。发布了9个流行的开源 LLM 模型的 Elo rating 并推出排行榜。平台采用 FastChat 多模型服务系统，在多个语言下提供交互式界面，数据来源于用户投票。总结了 Chatbot Arena 的优点并计划提供更好的采样算法、排名和服务系统     |   [截止2023年5月3日](https://lmsys.org/blog/2023-05-03-arena/)    |
 |   类ChatGPT模型评测总结   |   大型语言模型(LLM)受到广泛关注，这些强大的模型能够理解复杂的信息，并对各种问题提供类人的回应。其中GPT-3和GPT-4表现最好，Flan-t5和Lit-LLaMA表现也不错。但要注意，模型商用可能需要付费和数据共享    |  [blog](https://lightning.ai/pages/community/community-discussions/the-ultimate-battle-of-language-models-lit-llama-vs-gpt3.5-vs-bloom-vs/)     |
 |   大型语言模型（LLMs）大盘点   |       |   [blog](https://mp.weixin.qq.com/s/y81NvvWqyOnaBoKyV_1f6A)    |
 |   大模型评测方面的最新研究   |    长文本建模一直是ChaGPT令人惊艳的能力之一，我们以【篇章翻译】为实验场景，对大模型的篇章建模能力进行全面、细粒度的测试。   |  [paper](https://arxiv.org/abs/2304.02210)     |
-|中文大模型评测工具&排行榜|C-Eval是一个全面的中文评估套件，适用于基础模型。它包含13948个多项选择题，涵盖52个不同的学科和四个难度级别，具体如下所示。请访问我们的网站或查阅我们的论文获取更多详细信息。|[github](https://github.com/SJTU-LIT/ceval)[paper](https://arxiv.org/abs/2305.08322)|
-|OpenCompass 大模型评测|OpenCompass 上海人工智能实验室开发的一款开源、高效、全面的评测大模型体系及开放平台，提供完整开源可复现的评测框架，支持大语言模型、多模态模型各类模型的一站式评测。利用分布式技术，即使面对千亿参数模型也能在数小时内完成评测。基于多个不同维度的高认可度数据集开放多样化的评测方式，包括零样本评测、小样本评测和思维链评测，全方位量化模型各个维度能力。|[github](https://github.com/internLM/OpenCompass/)  [website](https://opencompass.org.cn/)|
+|中文大模型评测工具&排行榜|C-Eval是一个全面的中文评估套件，适用于基础模型。它包含13948个多项选择题，涵盖52个不同的学科和四个难度级别，具体如下所示。请访问我们的网站或查阅我们的论文获取更多详细信息。|[github](https://github.com/hkust-nlp/ceval)[paper](https://arxiv.org/abs/2305.08322)|
+|OpenCompass 大模型评测|OpenCompass 上海人工智能实验室开发的一款开源、高效、全面的评测大模型体系及开放平台，提供完整开源可复现的评测框架，支持大语言模型、多模态模型各类模型的一站式评测。利用分布式技术，即使面对千亿参数模型也能在数小时内完成评测。基于多个不同维度的高认可度数据集开放多样化的评测方式，包括零样本评测、小样本评测和思维链评测，全方位量化模型各个维度能力。|[github](https://github.com/open-compass/opencompass)  [website](https://opencompass.org.cn/)|
 
 # 类ChatGPT的资料
 
@@ -149,7 +149,7 @@
 |   SmartGPT    |   旨在为大型语言模型(尤其是GPT-3.5和GPT-4)提供完成复杂任务的能力，通过将它们分解成更小的问题，并使用互联网和其他外部来源收集信息。特点包括模块化设计，易于配置，以及对插件的高度支持。SmartGPT的运作基于"Autos"的概念，包括"Runner"和"Assistant"两种类型，都配有处理计划、推理和任务执行的LLM代理。此外，SmartGPT还具有内存管理系统，以及可以定义各种命令的插件系统     |  [github-SmartGPT](https://github.com/Cormanz/smartgpt)  |
 | OpenGPT      |   用于创建基于指令的数据集并训练对话领域专家大型语言模型(LLMs)的框架。已经成功应用于训练健康护理对话模型NHS-LLM，利用来自英国国家卫生服务体系(NHS)网站的数据，生成了大量的问答对和独特对话  |          [github-OpenGPT](https://github.com/CogStack/OpenGPT) |
 |   PaLM 2技术报告   |   Google最新发布PaLM 2，一种新的语言模型，具有更好的多语言和推理能力，同时比其前身PaLM更节省计算资源。PaLM 2综合了多项研究进展，包括计算最优的模型和数据规模、更多样化和多语言的数据集、以及更有效的模型架构和目标函数。PaLM 2在多种任务和能力上达到了最先进的性能，包括语言水平考试、分类和问答、推理、编程、翻译和自然语言生成等。PaLM 2还展示了强大的多语言能力，能够处理数百种语言，并在不同语言之间进行翻译和解释。PaLM 2还考虑了负责任的使用问题，包括推理时控制毒性、减少记忆化、评估潜在的伤害和偏见等    |    [PaLM 2 Technical Report](https://ai.google/static/documents/palm2techreport.pdf)   |
-|   DB-GPT   |    于vicuna-13b和FastChat的开源实验项目，采用了langchain和llama-index技术进行上下文学习和问答。项目完全本地化部署，保证数据的隐私安全，能直接连接到私有数据库处理私有数据。其功能包括SQL生成、SQL诊断、数据库知识问答等   |   [github-DB-GPT](https://github.com/csunny/DB-GPT)     |
+|   DB-GPT   |    于vicuna-13b和FastChat的开源实验项目，采用了langchain和llama-index技术进行上下文学习和问答。项目完全本地化部署，保证数据的隐私安全，能直接连接到私有数据库处理私有数据。其功能包括SQL生成、SQL诊断、数据库知识问答等   |   [github-DB-GPT](https://github.com/eosphoros-ai/DB-GPT)     |
 |  Transformers相关文献资源大列表    |   包含了各种各样的Transformer模型，例如BERT、GPT、Transformer-XL等，这些模型已经在许多自然语言处理任务中得到了广泛应用。此外，该列表还提供了这些模型的相关论文和代码链接，为自然语言处理领域的研究人员和开发者提供了很好的参考资源    |   [github](https://github.com/abacaj/awesome-transformers)    |
 |   GPT-4终极指南   |    一份关于如何使用GPT3和GPT4的指南，其中包括100多个资源，可以帮助学习如何用它来提高生活效率。包括如何学习ChatGPT基础知识、如何学习ChatGPT高级知识、如何在语言学习中使用GPT-3、如何在教学中使用GPT-3、如何使用GPT-4等，还提供了如何升级到ChatGPT+计划以使用GPT-4以及如何免费使用GPT-4的方法等内容。同时，还提供了如何在业务、生产力、受益、金钱等方面使用ChatGPT的指南   |   [link](https://doc.clickup.com/37456139/d/h/13q28b-324/e2a22b0c164b1f9)    |
 |  基于LoRA的LLM参数高效微调    |       |   [link](https://sebastianraschka.com/blog/2023/llm-finetuning-lora.html)    |
@@ -165,7 +165,7 @@
 |  ChatGPT中文指南    |       |   [gitlab](https://gitlab.com/awesomeai/awesome-chatgpt-zh)    |
 |   探讨了ChatGPT在自然语言处理中的应用、优势、限制以及未来发展方向   |   强调了在使用该技术时的伦理道德考量和提示工程技术。    |    [paper](https://arxiv.org/abs/2304.02017)   |
 |大型语言模型相关文献资源列表||[github](https://github.com/RUCAIBox/LLMSurvey)|
-|大型语言模型文献综述--中文版||[github](https://github.com/fighting41love/funNLP/tree/master/data/paper/LLM_Survey_Chinese_0418.pdf)|
+|大型语言模型文献综述--中文版||[github](https://github.com/fighting41love/funNLP/blob/master/data/paper/LLM_Survey_Chinese_0418.pdf)|
 |ChatGPT 相关资源大列表||[github](https://github.com/OpenMindClub/awesome-chatgpt)|
 |Pre-Training to Learn in Context||[paper](https://arxiv.org/abs/2305.09137)|
 |Langchain架构图||[image](https://pbs.twimg.com/media/Fv4hst2aIAAKypt?format=jpg&name=4096x4096)|
@@ -187,7 +187,7 @@
 | Open-Chinese-LLaMA     |   基于 LLaMA-7B 经过 中文数据集增量预训练 产生的 中文大语言模型基座    |   [github](https://github.com/OpenLMLab/OpenChineseLLaMA)    |
 |   OpenLLaMA   |   LLaMA模型的开源复现，在RedPajama数据集上训练，使用了与LLaMA相同的预处理步骤和超参数，模型结构，上下文长度，训练步骤，学习率调度和优化器。OpenLLaMA的PyTorch和Jax权重可以在Huggingface Hub上获得。OpenLLaMA在各种任务中展现出与LLaMA和GPT-J相似的表现，部分任务表现优异    |  [github](https://github.com/openlm-research/open_llama)     |
 |  replit-code-v1-3b    |   BY-SA 4.0授权发布，这意味着允许商业使用    |  [link](https://huggingface.co/replit/replit-code-v1-3b)    |
-|   MOSS   |  MOSS是一个支持中英双语和多种插件的开源对话语言模型，moss-moon系列模型具有160亿参数，在FP16精度下可在单张A100/A800或两张3090显卡运行，在INT4/8精度下可在单张3090显卡运行。MOSS基座语言模型在约七千亿中英文以及代码单词上预训练得到，后续经过对话指令微调、插件增强学习和人类偏好训练具备多轮对话能力及使用多种插件的能力。     |   [github](https://github.com/OpenLMLab/MOSS)   |
+|   MOSS   |  MOSS是一个支持中英双语和多种插件的开源对话语言模型，moss-moon系列模型具有160亿参数，在FP16精度下可在单张A100/A800或两张3090显卡运行，在INT4/8精度下可在单张3090显卡运行。MOSS基座语言模型在约七千亿中英文以及代码单词上预训练得到，后续经过对话指令微调、插件增强学习和人类偏好训练具备多轮对话能力及使用多种插件的能力。     |   [github](https://github.com/OpenMOSS/MOSS)   |
 |   RedPajama   |   1.2 万亿tokens数据集    |  [link](https://www.together.xyz/blog/redpajama)     |
 |  chinese_llama_alpaca_lora 抽取框架  |       |   [github](https://github.com/zhangnn520/chinese_llama_alpaca_lora)    |
 |   Scaling Transformer to 1M tokens and beyond with RMT   |  该论文提出一种名为 RMT 的新技术，或许可将 Transform 的 Token 上限扩展至 100 万，甚至更多。     |     [github](arxiv.org/abs/2304.11062)  |
@@ -197,22 +197,22 @@
 |  Baize：一种对自聊天数据进行参数高效调优的开源聊天模型    |   Baize是一个开源的聊天模型，可以进行多轮对话。它是通过使用ChatGPT自我对话生成高质量的多轮聊天语料库，并使用参数高效调整来增强LLaMA（一个开源的大型语言模型）而创建的。Baize模型在具有最小潜在风险的情况下表现出良好的多轮对话性能。它可以在单个GPU上运行，使更广泛的研究人员可以使用它。Baize模型和数据仅用于研究目的。    |    [论文地址](arxiv.org/abs/2304.01196)[源码地址](https://github.com/project-baize/baize)   |
 |   GPTrillion--未找到开源代码   |  包含1.5万亿（1.5T）参数的大模型GPTrillion开源了，号称是目前世界上最大的开源LLM    |    [google_doc](https://docs.google.com/document/d/1i9PivZcF9q2kQNBL-SurK_Hs5nFw24zGEWNcFrONCdo/edit)   |
 |Cerebras-GPT-13B(可商用)||[hugging_face](https://huggingface.co/cerebras/Cerebras-GPT-13B)|
-|Chinese-ChatLLaMA|中文ChatLLaMA对话模型；预训练/指令微调数据集，基于 TencentPretrain 多模态预训练框架构建，支持简繁体中文、英文、日文等多语言|[github](https://github.com/ydli-ai/Chinese-ChatLLaMA)|
+|Chinese-ChatLLaMA|中文ChatLLaMA对话模型；预训练/指令微调数据集，基于 TencentPretrain 多模态预训练框架构建，支持简繁体中文、英文、日文等多语言|[github](https://github.com/CVI-SZU/Linly)|
 |Lit-LLaMA|基于Apache 2.0许可证完全开源的LLaMA独立实现，建立在nanoGPT之上，旨在解决原始LLaMA代码采用GPL许可证的限制，以实现更广泛的学术和商业应用|[github](https://github.com/Lightning-AI/lit-llama)|
 |MosaicML|MPT-7B-StoryWriter，65K tokens，可以把《了不起的盖茨比》都一次性扔进去。|[huggingface](https://huggingface.co/spaces/mosaicml/mpt-7b-storywriter)|
-|Langchain|大型语言模型（LLMs）正在成为一项具有变革性的技术，使开发者能够构建以前无法实现的应用程序。然而，仅仅使用这些独立的LLMs通常不足以创建一个真正强大的应用程序 - 真正的力量来自于能够将它们与其他计算或知识来源相结合。|[github](https://github.com/hwchase17/langchain)|
-|Guidance|引导能够比传统的提示或链接更有效地控制现代语言模型，并且更高效。引导程序允许您将生成、提示和逻辑控制交错到单一连续流中，与语言模型实际处理文本的方式相匹配。像"Chain of Thought"及其许多变体（例如ART、Auto-CoT等）这样的简单输出结构已被证明能改善语言模型的性能。更强大的语言模型（如GPT-4）的出现使得更丰富的结构成为可能，而引导则使得构建这种结构变得更加容易和经济。|[github](https://github.com/microsoft/guidance)|
+|Langchain|大型语言模型（LLMs）正在成为一项具有变革性的技术，使开发者能够构建以前无法实现的应用程序。然而，仅仅使用这些独立的LLMs通常不足以创建一个真正强大的应用程序 - 真正的力量来自于能够将它们与其他计算或知识来源相结合。|[github](https://github.com/langchain-ai/langchain)|
+|Guidance|引导能够比传统的提示或链接更有效地控制现代语言模型，并且更高效。引导程序允许您将生成、提示和逻辑控制交错到单一连续流中，与语言模型实际处理文本的方式相匹配。像"Chain of Thought"及其许多变体（例如ART、Auto-CoT等）这样的简单输出结构已被证明能改善语言模型的性能。更强大的语言模型（如GPT-4）的出现使得更丰富的结构成为可能，而引导则使得构建这种结构变得更加容易和经济。|[github](https://github.com/guidance-ai/guidance)|
 |WizardLM|赋予大型预训练语言模型遵循复杂指令的能力，使用完整进化指令（约300k）训练的WizardLM-7B模型|[github](https://github.com/nlpxucan/WizardLM)|
 
 # LLM的训练_推理_低资源_高效训练
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :----   |          :--- |
 |QLoRA--Guanaco|一种高效的微调方法，可以在单个48GB的GPU上微调一个拥有65B参数的模型，同时保持完整的16位微调任务性能，并通过QLoRA将梯度反向传播通过一个冻结的、4位量化的预训练语言模型到低秩适配器（LoRA）|[github](https://github.com/artidoro/qlora)|
-|Chinese-Guanaco|一个中文低资源的量化训练/部署方案|[github](https://github.com/jianzhnie/Chinese-Guanaco)|
+|Chinese-Guanaco|一个中文低资源的量化训练/部署方案|[github](https://github.com/jianzhnie/LLamaTuner)|
 |   DeepSpeed Chat: 一键式RLHF训练  |       |   [github](http://github.com/microsoft/DeepSpeed/)    |
-|   LLMTune: 在消费级GPU上微调大型65B+LLM   |   可以在普通消费级GPU上进行4位微调，例如最大的65B LLAMA模型。LLMTune还实现了LoRA算法和GPTQ算法来压缩和量化LLM，并通过数据并行处理大型模型。此外，LLMTune提供了命令行界面和Python库的使用方式    |  [github](https://github.com/kuleshov-group/llmtune)     |
+|   LLMTune: 在消费级GPU上微调大型65B+LLM   |   可以在普通消费级GPU上进行4位微调，例如最大的65B LLAMA模型。LLMTune还实现了LoRA算法和GPTQ算法来压缩和量化LLM，并通过数据并行处理大型模型。此外，LLMTune提供了命令行界面和Python库的使用方式    |  [github](https://github.com/kuleshov-group/llmtools)     |
 |  基于ChatGLM-6B+LoRA在指令数据集上进行微调    |  基于deepspeed支持多卡微调，速度相比单卡提升8-9倍具体设置可见 微调3 基于DeepSpeed进行Lora微调     |    [github](https://github.com/yanqiangmiffy/InstructGLM)   |
-|  微软发布RLHF训练工具DeepSpeed Chat    |       |  [github](https://github.com/microsoft/DeepSpeedExamples/tree/master/applications/DeepSpeed-Chat)     |
+|  微软发布RLHF训练工具DeepSpeed Chat    |       |  [github](https://github.com/deepspeedai/DeepSpeedExamples/tree/master/applications/DeepSpeed-Chat)     |
 |  LlamaChat：Mac上基于LLaMa的聊天机器人    |       |  [github](https://github.com/alexrozanski/LlamaChat)     |
 |   ChatGPT/GPT4开源“平替”们   |       |   [github](https://github.com/chenking2020/FindTheChatGPTer)    |
 |训练大型机器学习模型的实用建议和技巧|帮助您训练大型模型（>1B 参数）、避免不稳定性、保存开始失败的实验而不从 0 重新开始|[link](https://wandb.ai/craiyon/report/reports/Recipe-Training-Large-Models--VmlldzozNjc4MzQz)|
@@ -221,7 +221,7 @@
 |   GPT4All   |    一个允许在Macbook本地运行GPT的开源项目。基于LLaMa-7B大语言模型打造，包括数据、代码和demo都是开源的，对话风格偏向AI助理   |    [github](https://github.com/nomic-ai/gpt4all)   |
 |   用Alpaca-LoRA微调ChatGPT类模型   |       |  [link](https://replicate.com/blog/fine-tune-alpaca-with-lora)     |
 |  LMFlow    |   可扩展、方便有效的工具箱，用于微调大型机器学习模型    |   [github](https://github.com/OptimalScale/LMFlow)    |
-|闻达：大型语言模型调用平台|目前支持chatGLM-6B、chatRWKV、chatYuan和chatGLM-6B模型下的chatPDF（自建知识库查找）' |[github](https://github.com/l15y/wenda)|
+|闻达：大型语言模型调用平台|目前支持chatGLM-6B、chatRWKV、chatYuan和chatGLM-6B模型下的chatPDF（自建知识库查找）' |[github](https://github.com/wenda-LLM/wenda)|
 |Micro Agent|小型自主智能体开源项目，由LLM(OpenAI GPT-4)提供动力，可以为你编写软件，只需设置一个“目的”，让它自己工作|[github](https://github.com/pHaeusler/micro-agent )|
 |Llama-X|开源的学术研究项目，通过社区共同努力，逐步将LLaMA的性能提高到SOTA LLM水平，节省重复工作，共同创造更多、更快的增量|[github](https://github.com/AetherCortex/Llama-X)|
 |Chinese-LLaMA-Alpaca|中文LLaMA&Alpaca大语言模型+本地部署 (Chinese LLaMA & Alpaca LLMs) - 开源了经过中文文本数据预训练的中文LLaMA大模型；开源了进一步经过指令精调的中文Alpaca大模型；快速地使用笔记本电脑（个人PC）本地部署和体验量化版大模型| [github](https://github.com/ymcui/Chinese-LLaMA-Alpaca) |
@@ -241,7 +241,7 @@
 |   OpenBuprompt-engineering-note  |   提示工程笔记(课程总结)》介绍了面向开发者的 ChatGPT Prompt Engineering Learning Notes 课程，该课程提供了语言模型的工作原理和提示工程实践，并展示了如何将语言模型 API 应用于各种任务的应用程序中。课程包括总结、推断、转换、扩展和打造聊天机器人等方面的内容，并讲述了如何设计好的提示和构建自定义聊天机器人。  |  [github-OpenBuprompt](https://islinxu.github.io/prompt-engineering-note/)  |
 |  提示工程指南    |       |   [link](https://www.promptingguide.ai/zh)    |
 |  AIGC提示工程学习站 Learn Prompt   |  ChatGPT/Midjourney/Runway     |  [link](https://www.learnprompt.pro/)     |
-|  Prompts 精选 - ChatGPT 使用指南    |   ChatGPT 使用指南，提升 ChatGPT 可玩性和可用性    |  [github](https://github.com/yzfly/wonderful-prompts)     |
+|  Prompts 精选 - ChatGPT 使用指南    |   ChatGPT 使用指南，提升 ChatGPT 可玩性和可用性    |  [github](https://github.com/langgptai/wonderful-prompts)     |
 |   非官方的ChatGPT资源聚合列表，旨在汇总使用ChatGPT   |    旨在汇总使用ChatGPT的应用、Web应用、浏览器扩展、CLI工具、机器人、集成、软件包、文章等资源   |   [github](https://github.com/sindresorhus/awesome-chatgpt)    |
 | Snack Prompt：ChatGPT Prompt提示分享社区   |       |    [link](https://snackprompt.com/)   |
 |   ChatGPT提问技巧   |  如何向 ChatGPT 提问以获得高质量答案：提示技巧工程完全指南     |   [github](https://github.com/ORDINAND/The-Art-of-Asking-ChatGPT-for-High-Quality-Answers-A-complete-Guide-to-Prompt-Engineering-Technique )    |
@@ -254,15 +254,15 @@
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :----   |          :--- |
-|   privateGPT    |    基于GPT4All-J的私有化部署文档问答平台，无需联网，能100%保证用户的隐私不泄露。提供了一个API，用户可以使用自己的文档进行交互式问答和生成文本。此外，平台支持自定义训练数据和模型参数，以满足个性化需求    |  [github-privateGPT](https://github.com/imartinez/privateGPT)  |
+|   privateGPT    |    基于GPT4All-J的私有化部署文档问答平台，无需联网，能100%保证用户的隐私不泄露。提供了一个API，用户可以使用自己的文档进行交互式问答和生成文本。此外，平台支持自定义训练数据和模型参数，以满足个性化需求    |  [github-privateGPT](https://github.com/zylon-ai/private-gpt)  |
 |  Auto-evaluator   |  文档问答的自动评估 ；、     |  [github](https://github.com/langchain-ai/auto-evaluator)    |
 |   PDF GP   |   一个基于 GPT 实现的开源 PDF 文档聊天方案,主要实现以下功能：跟 PDF 文档进行一对一对话；自动切割内容，并使用强大的深度平均网络编码器来生成嵌入；对 PDF 内容执行语义搜索，并将最相关的嵌入传递给 Open AI；自定义逻辑，生成更精确的响应信息，速度要比 OpenAI 的快。    |    [github](https://github.com/bhaskatripathi/pdfGPT)   |
-|Redis-LLM-Document-Chat|用LlamaIndex、Redis和OpenAI与PDF文档进行交互，包含一个Jupyter笔记本，演示了如何使用Redis作为向量数据库来存储和检索文档向量，还展示了如何使用LlamaIndex在文档中执行语义搜索，以及如何利用OpenAI提供类似聊天机器人的体验|[github](https://github.com/RedisVentures/LLM-Document-Chat)|
+|Redis-LLM-Document-Chat|用LlamaIndex、Redis和OpenAI与PDF文档进行交互，包含一个Jupyter笔记本，演示了如何使用Redis作为向量数据库来存储和检索文档向量，还展示了如何使用LlamaIndex在文档中执行语义搜索，以及如何利用OpenAI提供类似聊天机器人的体验|[github](https://github.com/redis-developer/LLM-Document-Chat)|
 |doc-chatbot|GPT-4 + Pinecone + LangChain + MongoDB实现的文档聊天机器人，可多文件、多话题和多窗口聊天，聊天历史由MongoDB保存|[github](https://github.com/dissorial/doc-chatbot )|
 |document.ai|基于向量数据库与GPT3.5的通用本地知识库方案(A universal local knowledge base solution based on vector database and GPT3.5)|[github](https://github.com/GanymedeNil/document.ai)|
 |DocsGPT|DocsGPT是一种尖端的开源解决方案，可以简化在项目文档中查找信息的过程。通过集成强大的GPT模型，开发人员可以轻松地提出关于项目的问题并获得准确的答案。|[github](https://github.com/arc53/DocsGPT)|
 |ChatGPT Retrieval Plugin|ChatGPT检索插件存储库提供了一种灵活的解决方案，可以使用自然语言查询对个人或组织文档进行语义搜索和检索。|[github](https://github.com/openai/chatgpt-retrieval-plugin)|
-|LamaIndex|lamaIndex（GPT索引）是您的LLM应用程序的数据框架。|[github](https://github.com/jerryjliu/llama_index)|
+|LamaIndex|lamaIndex（GPT索引）是您的LLM应用程序的数据框架。|[github](https://github.com/run-llama/llama_index)|
 |chatWeb|ChatWeb可以爬取任意网页或PDF，DOCX，TXT文件并提取正文，可以生成嵌入式概要，可以根据正文内容回答你的问题。 基于gpt3.5的chatAPI和embeddingAPI，以及向量数据库实现。|[github](https://github.com/SkywalkerDarren/chatWeb)|
 
 # 类ChatGPT的行业应用
@@ -272,7 +272,7 @@
 |   新闻报道进行情感分析    |  用ChatGPT通过对上市公司的新闻报道进行情感分析，在15个月时间内在股票市场(交易期权)产生了500%的回报（在历史数据中测试得出的结果）——探讨了ChatGPT在利用新闻标题的情感分析来预测股市回报方面的潜力。发现ChatGPT的情感分析能力超过了传统的方法，并且与股市回报呈正相关。提出ChatGPT在金融经济领域有很大的价值，并对未来的研究和应用提出了一些启示和建议   |  [paper](https://arxiv.org/abs/2304.07619)  |
 |  编程语言生成模型 StarCoder    |   BigCode是 ServiceNow Inc. 和 Hugging Face Inc. 合作成立的。StarCoder 有多个版本。核心版本 StarCoderBase 具有 155 亿个参数，支持80多种编程语言，8192个token的上下文。视频为其vscode插件效果    |    [github](https://github.com/bigcode-project/starcoder)   |
 |  CodeGen2: Lessons for Training LLMs on Programming and Natural Languages    |   code generation    |    [paper](https://arxiv.org/abs/2305.02309)   |
-|  MedicalGPT-zh：中文医疗通用语言模型    |   中文医疗通用语言模型，基于28个科室的医疗共识与临床指南文本，提高模型的医疗领域知识与对话能力    |    [github](https://github.com/MediaBrain-SJTU/MedicalGPT-zh)   |
+|  MedicalGPT-zh：中文医疗通用语言模型    |   中文医疗通用语言模型，基于28个科室的医疗共识与临床指南文本，提高模型的医疗领域知识与对话能力    |    [github](https://github.com/MediaBrain-SJTU/MING)   |
 |  MagicSlides    |    不少人梦寐以求的AI自作PPT，免费版每月能做3个PPT，支持2500字输入   |    [link](https://www.magicslides.app/)   |
 |   SalesGPT   |   使用LLM实现上下文感知的销售助手，可自动化销售拓展代表的活动，如外呼销售电话    |   [github](https://github.com/filip-michalsky/SalesGPT)    |
 |  华驼(HuaTuo): 基于中文医学知识的LLaMA微调模型    |       |   [github](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese)    |
@@ -282,7 +282,7 @@
 |   ChatDoctor   |  一个基于医学领域知识微调LLaMA的医学聊天模型，其中医学数据包含大约700种疾病的数据、以及大约5000段医生和病人的对话记录     |   [paper](https://arxiv.org/abs/2303.14070)    |
 |CodeGPT|提高编程能力的关键在于数据。CodeGPT是通过GPT生成的用于GPT的代码对话数据集。现在公开了32K条中文数据，让模型更擅长编程|[github](https://github.com/zxx000728/CodeGPT)|
 |LaWGPT |一系列基于中文法律知识的开源大语言模型|[github](https://github.com/pengxiao-song/LawGPT)|
-|LangChain-ChatGLM-Webui|受langchain-ChatGLM启发, 利用LangChain和ChatGLM-6B系列模型制作的Webui, 提供基于本地知识的大模型应用.目前支持上传 txt、docx、md、pdf等文本格式文件, 提供包括ChatGLM-6B系列、Belle系列等模型文件以及GanymedeNil/text2vec-large-chinese、nghuyong/ernie-3.0-base-zh、nghuyong/ernie-3.0-nano-zh等Embedding模型.|[github](https://github.com/thomas-yanxin/LangChain-ChatGLM-Webui)|
+|LangChain-ChatGLM-Webui|受langchain-ChatGLM启发, 利用LangChain和ChatGLM-6B系列模型制作的Webui, 提供基于本地知识的大模型应用.目前支持上传 txt、docx、md、pdf等文本格式文件, 提供包括ChatGLM-6B系列、Belle系列等模型文件以及GanymedeNil/text2vec-large-chinese、nghuyong/ernie-3.0-base-zh、nghuyong/ernie-3.0-nano-zh等Embedding模型.|[github](https://github.com/X-D-Lab/LangChain-ChatGLM-Webui)|
 
 # 类ChatGPT的课程资料
 
@@ -303,7 +303,7 @@
 | :---        |    :----   |          :--- |
 |   LLM模型安全研究   |       |   [link](https://www.docdroid.net/KfwKd1y/llm-redteaming-pdf)    |
 |  Chatbot Injections & Exploit    | 收集了一些Chatbot注入和漏洞的例子，以帮助人们了解Chatbot的潜在漏洞和脆弱性。注入和攻击的方式包括命令注入、字符编码、社交工程、表情符号、Unicode等。仓库提供了一些示例，其中一些包括可用于攻击Chatbot的表情符号列表      | [github](https://github.com/Cranot/chatbot-injections-exploits)      |
-|   GPTSecurity   |    一个涵盖了前沿学术研究和实践经验分享的社区，集成了生成预训练 Transformer（GPT）、人工智能生成内容（AIGC）以及大型语言模型（LLM）等安全领域应用的知识。在这里，您可以找到关于GPT/AIGC/LLM最新的研究论文、博客文章、实用的工具和预设指令（Prompts）。   |   [github](https://github.com/mo-xiaoxi/GPTSecurity)    |
+|   GPTSecurity   |    一个涵盖了前沿学术研究和实践经验分享的社区，集成了生成预训练 Transformer（GPT）、人工智能生成内容（AIGC）以及大型语言模型（LLM）等安全领域应用的知识。在这里，您可以找到关于GPT/AIGC/LLM最新的研究论文、博客文章、实用的工具和预设指令（Prompts）。   |   [github](https://github.com/Clouditera/Clouditera.github.io)    |
 
 
 # 多模态LLM
@@ -320,7 +320,7 @@
 |  OFA-Chinese：中文多模态统一预训练模型    |  transformers结构的中文OFA模型     |    [github](https://github.com/yangjianxin1/OFA-Chinese)   |
 |文生图开源模型试炼场|可根据输入文字同时用stable-diffusion 1.5、stable-diffusion 2.1、DALL-E、kandinsky-2等模型生成图像，方便测试比较|[link](https://zoo.replicate.dev/?id=a-still-life-of-birds-analytical-art-by-ludwig-knaus-wfsbarr)|
 |LLMScore|LLMScore是一种全新的框架，能够提供具有多粒度组合性的评估分数。它使用大语言模型（LLM）来评估文本到图像生成模型。首先，将图像转化为图像级别和对象级别的视觉描述，然后将评估指令输入到LLM中，以衡量合成图像与文本的对齐程度，并最终生成一个评分和解释。我们的大量分析显示，LLMScore在众多数据集上与人类判断的相关性最高，明显优于常用的文本-图像匹配度量指标CLIP和BLIP。|[paper](https://arxiv.org/abs/2305.11116)[github](https://github.com/YujieLu10/LLMScore)|
-|VisualGLM-6B|VisualGLM-6B 是一个开源的，支持图像、中文和英文的多模态对话语言模型，语言模型基于 ChatGLM-6B，具有 62 亿参数；图像部分通过训练 BLIP2-Qformer 构建起视觉模型与语言模型的桥梁，整体模型共78亿参数。|[github](https://github.com/THUDM/VisualGLM-6B)|
+|VisualGLM-6B|VisualGLM-6B 是一个开源的，支持图像、中文和英文的多模态对话语言模型，语言模型基于 ChatGLM-6B，具有 62 亿参数；图像部分通过训练 BLIP2-Qformer 构建起视觉模型与语言模型的桥梁，整体模型共78亿参数。|[github](https://github.com/zai-org/VisualGLM-6B)|
 
 # LLM的数据集
 | 资源名（Name）      | 描述（Description） | 链接     |
@@ -332,7 +332,7 @@
 |UltraChat|大规模、信息丰富、多样化的多轮对话数据|[github](https://github.com/thunlp/UltraChat)|
 |ConvFinQA金融数据问答||[github](https://robustfin.github.io/2023/shared_task)|
 |   The botbots dataset   |  一个包含对话内容的数据集，对话内容来自于两个ChatGPT实例(gpt-3.5-turbo)，CLT命令和对话提示来自GPT-4，覆盖多种情境和任务，生成成本约为35美元，可用于研究和训练更小的对话模型(如Alpaca)     |   [github](https://github.com/radi-cho/botbots)    |
-|  alpaca_chinese_dataset - 人工精调的中文对话数据集    |       |   [github](https://github.com/hikariming/alpaca_chinese_dataset)    |
+|  alpaca_chinese_dataset - 人工精调的中文对话数据集    |       |   [github](https://github.com/hikariming/chat-dataset-baseline)    |
 |CodeGPT-data|提高编程能力的关键在于数据。CodeGPT是通过GPT生成的用于GPT的代码对话数据集。现在公开了32K条中文数据，让模型更擅长编程|[github](https://github.com/zxx000728/CodeGPT)|
 
 ----
@@ -343,7 +343,7 @@
 | :---        |    :----   |          :--- |
 |   人名语料库    |        |  [wainshine/Chinese-Names-Corpus](https://github.com/wainshine/Chinese-Names-Corpus)  |
 |   Chinese-Word-Vectors    |  各种中文词向量      |  [github repo](https://github.com/Embedding/Chinese-Word-Vectors)  |
-|    中文聊天语料    |   该库搜集了包含豆瓣多轮, PTT八卦语料, 青云语料, 电视剧对白语料, 贴吧论坛回帖语料,微博语料,小黄鸡语料     |  [link](https://github.com/codemayq/chaotbot_corpus_Chinese)  |
+|    中文聊天语料    |   该库搜集了包含豆瓣多轮, PTT八卦语料, 青云语料, 电视剧对白语料, 贴吧论坛回帖语料,微博语料,小黄鸡语料     |  [link](https://github.com/codemayq/chinese-chatbot-corpus)  |
 |    中文谣言数据    |     该数据文件中，每一行为一条json格式的谣言数据   |   [github](https://github.com/thunlp/Chinese_Rumor_Dataset)  |
 |     中文问答数据集   |        |  [链接](https://pan.baidu.com/s/1QUsKcFWZ7Tg1dk_AbldZ1A) 提取码 2dva  |
 |    微信公众号语料   |   3G语料，包含部分网络抓取的微信公众号的文章，已经去除HTML，只包含了纯文本。每行一篇，是JSON格式，name是微信公众号名字，account是微信公众号ID，title是题目，content是正文     | [github](https://github.com/nonamestreet/weixin_public_corpus)    |
