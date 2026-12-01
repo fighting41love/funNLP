@@ -568,7 +568,7 @@
 |    自然语言生成资源大全    |        |   [github](https://github.com/tokenmill/awesome-nlg)  |
 |    中文生成任务基准测评    |        |  [github](https://github.com/CLUEbenchmark/CLGE)   |
 |     基于GPT2的特定主题文本生成/文本增广   |        |   [github](https://github.com/prakhar21/TextAugmentation-GPT2)  |
-|     编码、标记和实现一种可控高效的文本生成方法   |        |   [github](https://github.com/yannvgn/laserembeddings)  |
+|     编码、标记和实现一种可控高效的文本生成方法   |        |   [github](https://github.com/google-research/lasertagger)  |
 |    TextFooler针对文本分类/推理的对抗文本生成模块    |        |   [github](https://github.com/jind11/TextFooler)  |
 |    SimBERT     |基于UniLM思想、融检索与生成于一体的BERT模型        |   [github](https://github.com/ZhuiyiTechnology/simbert)  |
 |    新词生成及造句    |    不存在的词用GPT-2变体从头生成新词及其定义、例句    |    [github](https://github.com/turtlesoupy/this-word-does-not-exist) |
