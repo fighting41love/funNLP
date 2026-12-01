@@ -348,10 +348,10 @@
 |     中文问答数据集   |        |  [链接](https://pan.baidu.com/s/1QUsKcFWZ7Tg1dk_AbldZ1A) 提取码 2dva  |
 |    微信公众号语料   |   3G语料，包含部分网络抓取的微信公众号的文章，已经去除HTML，只包含了纯文本。每行一篇，是JSON格式，name是微信公众号名字，account是微信公众号ID，title是题目，content是正文     | [github](https://github.com/nonamestreet/weixin_public_corpus)    |
 |    中文自然语言处理 语料、数据集   |        |  [github](https://github.com/SophonPlus/ChineseNlpCorpus)  |
-|    任务型对话英文数据集    |     【最全任务型对话数据集】主要介绍了一份任务型对话数据集大全，这份数据集大全涵盖了到目前在任务型对话领域的所有常用数据集的主要信息。此外，为了帮助研究者更好的把握领域进展的脉络，我们以Leaderboard的形式给出了几个数据集上的State-of-the-art实验结果。   |   [github](https://github.com/AtmaHou/Task-Oriented-Dialogue-Dataset-Survey)     |
+|    任务型对话英文数据集    |     【最全任务型对话数据集】主要介绍了一份任务型对话数据集大全，这份数据集大全涵盖了到目前在任务型对话领域的所有常用数据集的主要信息。此外，为了帮助研究者更好的把握领域进展的脉络，我们以Leaderboard的形式给出了几个数据集上的State-of-the-art实验结果。   |   [github](https://github.com/AtmaHou/Task-Oriented-Dialogue-Research-Progress-Survey)     |
 |    语音识别语料生成工具    |    从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库    |   [github](https://github.com/yc9701/pansori)  |
 |     LitBankNLP数据集   |   支持自然语言处理和计算人文学科任务的100部带标记英文小说语料     |   [github](https://github.com/dbamman/litbank) |
-|    中文ULMFiT  |    情感分析 文本分类 语料及模型    |   [github](https://github.com/bigboNed3/chinese_ulmfit)  |
+|    中文ULMFiT  |    情感分析 文本分类 语料及模型    |   [github](https://github.com/practicingman/chinese_ulmfit)  |
 |    省市区镇行政区划数据带拼音标注    |        |   [github](https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov)  |
 |    教育行业新闻 自动文摘 语料库    |        |   [github](https://github.com/wonderfulsuccess/chinese_abstractive_corpus)  |
 |    中文自然语言处理数据集    |        |  [github](https://github.com/InsaneLife/ChineseNLPCorpus)   |
@@ -362,7 +362,7 @@
 |   《配色辞典》数据集     |        |  [github](https://github.com/mattdesl/dictionary-of-colour-combinations)   |
 |    42GB的JD客服对话数据(CSDD)    |        |   [github](https://github.com/jd-aig/nlp_baai/tree/master/pretrained_models_and_embeddings)  |
 |  70万对联数据       |        | [link](https://github.com/wb14123/couplet-dataset)   |
-|   用户名黑名单列表    |        |   [github](https://github.com/marteinn/The-Big-Username-Blacklist)  |
+|   用户名黑名单列表    |        |   [github](https://github.com/marteinn/The-Big-Username-Blocklist)  |
 |     依存句法分析语料   |    4万句高质量标注数据    |  [Homepage](http//hlt.suda.edu.cn/indexphp/Nlpcc-2019-shared-task)  |
 |      人民日报语料处理工具集  |        |  [github](https://github.com/howl-anderson/tools_for_corpus_of_people_daily)   |
 |  虚假新闻数据集 fake news corpus      |        |   [github](https://github.com/several27/FakeNewsCorpus)  |
@@ -418,15 +418,15 @@
 |   chinese-xinhua      |    中华新华字典数据库及api，包括常用歇后语、成语、词语和汉字    |   [github](https://github.com/pwxcoo/chinese-xinhua)  |
 |   SpaCy 中文模型     |   包含Parser, NER, 语法树等功能。有一些英文package使用spacy的英文模型的，如果要适配中文，可能需要使用spacy中文模型。     |   [github](https://github.com/howl-anderson/Chinese_models_for_SpaCy)    |
 |    中文字符数据    |        |  [github](https://github.com/skishore/makemeahanzi)   |
-|    Synonyms中文近义词工具包    |        |   [github](https://github.com/huyingxi/Synonyms)  |
+|    Synonyms中文近义词工具包    |        |   [github](https://github.com/chatopera/Synonyms)  |
 |   HarvestText     |   领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）     |   [github](https://github.com/blmoistawinde/HarvestText)   |
-|    word2word    |    方便易用的多语言词-词对集62种语言/3,564个多语言对    |   [github](https://github.com/Kyubyong/word2word)  |
+|    word2word    |    方便易用的多语言词-词对集62种语言/3,564个多语言对    |   [github](https://github.com/kakaobrain/word2word)  |
 |   多音字词典数据及代码     |        |  [github](https://github.com/mozillazg/phrase-pinyin-data)   |
 |    汉字、词语、成语查询接口    |        |   [github](https://github.com/netnr/zidian/tree/206028e5ce9a608afc583820df8dc2d1d4b61781)  |
 |    103976个英语单词库包    |    （sql版，csv版，Excel版）    |  [github](https://github.com/1eez/103976)   |
-|    英文脏话大列表    |        |   [github](https://github.com/zacanger/profane-words)  |
+|    英文脏话大列表    |        |   [github](https://github.com/zautumnz/profane-words)  |
 |      词语拼音数据  |        |   [github](https://github.com/mozillazg/phrase-pinyin-data)  |
-|   186种语言的数字叫法库     |        |   [github](https://github.com/google/UniNum)  |
+|   186种语言的数字叫法库     |        |   [github](https://github.com/google-research-datasets/uninum)  |
 |    世界各国大规模人名库    |        |   [github](https://github.com/philipperemy/name-dataset)  |
 |   汉字字符特征提取器 (featurizer)     |   提取汉字的特征（发音特征、字形特征）用做深度学习的特征     |   [github](https://github.com/howl-anderson/hanzi_char_featurizer)  |
 |     char_featurizer - 汉字字符特征提取工具   |        |    [github](https://github.com/charlesXu86/char_featurizer) |
@@ -458,7 +458,7 @@
 |  BERT生成句向量，BERT做文本分类、文本相似度计算     |        | [github](https://github.com/terrifyzhao/bert-utils)   |
 |  bert、ELMO的图解     |        |  [github](https://jalammargithubio/illustrated-bert/)  |
 |  BERT Pre-trained models and downstream applications     |        |  [github](https://github.com/asyml/texar/tree/master/examples/bert)  |
-|  语言/知识表示工具BERT & ERNIE      |        |   [github](https://github.com/PaddlePaddle/LARK)  |
+|  语言/知识表示工具BERT & ERNIE      |        |   [github](https://github.com/PaddlePaddle/ERNIE)  |
 |    Kashgari中使用gpt-2语言模型    |        |  [github](https://github.com/BrikerMan/Kashgari)   |
 |     Facebook LAMA   |    用于分析预训练语言模型中包含的事实和常识知识的探针。语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口    |  [github](https://github.com/facebookresearch/LAMA)   |
 |    中文的GPT2训练代码    |        |    [github](https://github.com/Morizeyao/GPT2-Chinese) |
@@ -525,7 +525,7 @@
 |    基于百度百科的中文知识图谱  |     抽取三元组信息，构建中文知识图谱     |   [github](https://github.com/lixiang0/WEB_KG)  |
 |    Zincbase 知识图谱构建工具包    |        |  [github](https://github.com/tomgrek/zincbase)   |
 |    基于知识图谱的问答系统    |        |  [github](https://github.com/WenRichard/KBQA-BERT)   |
-|    知识图谱深度学习相关资料整理    |        |   [github](https://github.com/lihanghang/Knowledge-Graph)  |
+|    知识图谱深度学习相关资料整理    |        |   [github](https://github.com/lihanghang/NLP-Knowledge-Graph)  |
 |   东南大学《知识图谱》研究生课程(资料)     |        |  [github](https://github.com/npubird/KnowledgeGraphCourse)   |
 |    知识图谱车音工作项目    |        |   [github](https://github.com/qiu997018209/KnowledgeGraph)  |
 |     《海贼王》知识图谱   |        |   [github](https://github.com/mrbulb/ONEPIECE-KG)  |
@@ -540,7 +540,7 @@
 |    LibKGE面向可复现研究的知识图谱嵌入库    |        |  [github](https://github.com/uma-pi1/kge)   |
 |   基于mongodb存储的军事领域知识图谱问答项目    |    包括飞行器、太空装备等8大类，100余小类，共计5800项的军事武器知识库，该项目不使用图数据库进行存储，通过jieba进行问句解析，问句实体项识别，基于查询模板完成多类问题的查询，主要是提供一种工业界的问答思想demo。    |   [github](https://github.com/liuhuanyong/QAonMilitaryKG)  |
 |     京东商品知识图谱   |        |   [github](https://github.com/liuhuanyong/ProductKnowledgeGraph)  |
-|    基于远监督的中文关系抽取    |        |    [github](https://github.com/xiaolalala/Distant-Supervised-Chinese-Relation-Extraction) |
+|    基于远监督的中文关系抽取    |        |    [github](https://github.com/xiaofei05/Distant-Supervised-Chinese-Relation-Extraction) |
 |  基于医药知识图谱的智能问答系统      |        |   [github](https://github.com/YeYzheng/KGQA-Based-On-medicine) |
 |    BLINK最先进的实体链接库    |        |   [github](https://github.com/facebookresearch/BLINK)  |
 |   一个小型的证券知识图谱/知识库     |        |    [github](https://github.com/lemonhu/stock-knowledge-graph) |
@@ -614,7 +614,7 @@
 |    Google发布Taskmaster-2自然语言任务对话数据集    |        |   [github](https://github.com/google-research-datasets/Taskmaster/tree/master/TM-2-2020)  |
 |    Haystack灵活、强大的可扩展问答(QA)框架    |        |   [github](https://github.com/deepset-ai/haystack)  |
 |    端到端的封闭域对话系统    |        |   [github](https://github.com/cdqa-suite/cdQA)  |
-|   Amazon发布基于知识的人-人开放领域对话数据集     |        |   [github](https://github.com/alexa/alexa-prize-topical-chat-dataset/)  |
+|   Amazon发布基于知识的人-人开放领域对话数据集     |        |   [github](https://github.com/alexa/Topical-Chat)  |
 |    基于百度webqa与dureader数据集训练的Albert Large QA模型    |        |   [github](https://github.com/wptoux/albert-chinese-large-webqa/tree/master)  |
 |   CommonsenseQA面向常识的英文QA挑战     |        |   [link](https://www.tau-nlp.org/commonsenseqa)  |
 |   MedQuAD(英文)医学问答数据集     |        |  [github](https://github.com/abachaa/MedQuAD)   |
@@ -632,7 +632,7 @@
 |    GitHub Typo Corpus大规模GitHub多语言拼写错误/语法错误数据集    |        |   [github](https://github.com/mhagiwara/github-typo-corpus)  |
 |    BertPunc基于BERT的最先进标点修复模型    |        |   [github](https://github.com/nkrnrnk/BertPunc)  |
 |    中文写作校对工具    |        |  [github](https://xiezuocat.com/#/)   |
-|文本纠错文献列表| Chinese Spell Checking (CSC) and Grammatical Error Correction (GEC)|[github](https://github.com/nghuyong/text-correction-papers)|
+|文本纠错文献列表| Chinese Spell Checking (CSC) and Grammatical Error Correction (GEC)|[github](https://github.com/nghuyong/Chinese-text-correction-papers)|
 |文本智能校对大赛冠军方案|已落地应用，来自苏州大学、达摩院团队|[link](https://mp.weixin.qq.com/s/2TjpmoYnt2BUTQVLi26AFA)|
 
 
@@ -653,11 +653,11 @@
 |    Common Voice语音识别数据集新版    |  包括来自42,000名贡献者超过1,400小时的语音样本，涵github     |   [link](https://voice.mozilla.org/en/datasets)     |
 |    speech-aligner    |  从“人声语音”及其“语言文本”，产生音素级别时间对齐标注的工具       |   [github](https://github.com/open-speech/speech-aligner)  |
 |   ASR语音大辞典/词典     |        |   [github](hhttps://github.com/aishell-foundation/DaCiDian)  |
-|     语音情感分析   |        |   [github](https://github.com/MITESHPUTHRANNEU/Speech-Emotion-Analyzer)  |
-|    masr     | 中文语音识别，提供预训练模型，高识别率       |   [github](https://github.com/lukhy/masr)  |
-|    面向语音识别的中文文本规范化    |        |  [github](https://github.com/speech-io/chinese_text_normalization)   |
+|     语音情感分析   |        |   [github](https://github.com/MiteshPuthran/Speech-Emotion-Analyzer)  |
+|    masr     | 中文语音识别，提供预训练模型，高识别率       |   [github](https://github.com/nobody132/masr)  |
+|    面向语音识别的中文文本规范化    |        |  [github](https://github.com/speechio/chinese_text_normalization)   |
 |      语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)  |        |   [github](https://github.com/aliutkus/speechmetrics)  |
-|    面向语音识别的中文/英文发音辞典    |        |   [github](https://github.com/speech-io/BigCiDian)  |
+|    面向语音识别的中文/英文发音辞典    |        |   [github](https://github.com/speechio/BigCiDian)  |
 |    CoVoSTFacebook发布的多语种语音-文本翻译语料库    | 包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文      |    [github](https://github.com/facebookresearch/covost) |
 |    Parakeet基于PaddlePaddle的文本-语音合成    |        |   [github](https://github.com/PaddlePaddle/Parakeet)  |
 |     (Java)准确的语音自然语言检测库   |        |   [github](https://github.com/pemistahl/lingua)  |
