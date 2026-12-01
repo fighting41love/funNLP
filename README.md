@@ -518,7 +518,6 @@
 | :---        |    :---  |          :--- |
 |    清华大学XLORE中英文跨语言百科知识图谱    |   百度、中文维基、英文维基    |  [link](https://xlore.org/downloadhtml)     |
 |    文档图谱自动生成    |        |   [github](https://github.com/liuhuanyong/TextGrapher)    |
-|     基于医疗领域知识图谱的问答系统   |        |   [github](https://github.com/zhihao-chen/QASystemOnMedicalGraph) <br>该repo参考了[github](https://github.com/liuhuanyong/QASystemOnMedicalKG)   |
 |    中文人物关系知识图谱项目    |        |   [github](https://github.com/liuhuanyong/PersonRelationKnowledgeGraph)  |
 |    AmpliGraph 知识图谱表示学习(Python)库知识图谱概念链接预测    |        |  [github](https://github.com/Accenture/AmpliGraph)    |
 |    中文知识图谱资料、数据及工具    |        |    [github](https://github.com/husthuke/awesome-knowledge-graph) |
@@ -546,7 +545,6 @@
 |   一个小型的证券知识图谱/知识库     |        |    [github](https://github.com/lemonhu/stock-knowledge-graph) |
 |   dstlr非结构化文本可扩展知识图谱构建平台     |        |   [github](https://github.com/dstlry/dstlr)  |
 |  百度百科人物词条属性抽取    |  用基于BERT的微调和特征提取方法来进行知识图谱      |   [github](https://github.com/sakuranew/BERT-AttributeExtraction)|
-|   新冠肺炎相关数据     |  新冠及其他类型肺炎中文医疗对话数据集；清华大学等机构的开放数据源（COVID-19）   | [github](https://www.aminer.cn/data-covid19/)<br>  [github](https://github.com/UCSD-AI4H/COVID-Dialogue) |
 |   DGL-KE 图嵌入表示学习算法     |        |   [github](https://github.com/awslabs/dgl-ke)  |
 |因果关系图谱||[method](https://github.com/liuhuanyong/CausalityEventExtraction) [data](https://github.com/fighting41love/CausalDataset)|
 |基于多领域文本数据集的因果事件对||[link](http://thuctc.thunlp.org/)|
@@ -928,7 +926,6 @@
 |     图片文字去除，可用于漫画翻译   |        |  [github](https://github.com/yu45020/Text_Segmentation_Image_Inpainting)   |
 |     CoupletAI - 对联生成   |   基于CNN+Bi-LSTM+Attention 的自动对对联系统     |  [github](https://github.com/WiseDoge/CoupletAI)   |
 |   用神经网络符号推理求解复杂数学方程     |        |    [github](https://ai.facebook.com/blog/using-neural-networks-to-solve-advanced-mathematics-equations/) |
-|   基于14W歌曲知识库的问答机器人    |     功能包括歌词接龙，已知歌词找歌曲以及歌曲歌手歌词三角关系的问答   |    [github](https://github.com/liuhuanyong/MusicLyricChatbot) |
 |    COPE - 格律诗编辑程序    |        |  [github](https://github.com/LingDong-/cope)   |
 |Paper2GUI | 一款面向普通人的AI桌面APP工具箱，免安装即开即用，已支持18+AI模型，内容涵盖语音合成、视频补帧、视频超分、目标检测、图片风格化、OCR识别等领域 |   [github](https://github.com/Baiyuetribe/paper2gui) |  
 |礼貌程度估算器（使用新浪微博数据训练）|| [github](https://github.com/tslmy/politeness-estimator) [paper](https://dl.acm.org/doi/abs/10.1145/3415190)|
@@ -992,7 +989,7 @@
 |     基于医疗领域知识图谱的问答系统   |        |   [github](https://github.com/zhihao-chen/QASystemOnMedicalGraph) 该repo参考了[github](https://github.com/liuhuanyong/QASystemOnMedicalKG)   |
 |     Chinese medical dialogue data 中文医疗对话数据集   |        |   [github](https://github.com/Toyhom/Chinese-medical-dialogue-data)  |
 |    一个大规模医疗对话数据集    |   包含110万医学咨询，400万条医患对话    |    [github](https://github.com/UCSD-AI4H/Medical-Dialogue-System) |
-|   新冠肺炎相关数据     |  新冠及其他类型肺炎中文医疗对话数据集；清华大学等机构的开放数据源（COVID-19）   | [github](https://www。aminer。cn/data-covid19/)<br>  [github](https://github.com/UCSD-AI4H/COVID-Dialogue) |
+|   新冠肺炎相关数据     |  新冠及其他类型肺炎中文医疗对话数据集；清华大学等机构的开放数据源（COVID-19）   | [github](https://www.aminer.cn/data-covid19/)<br>  [github](https://github.com/UCSD-AI4H/COVID-Dialogue) |
 
 
 # 法律自然语言处理
