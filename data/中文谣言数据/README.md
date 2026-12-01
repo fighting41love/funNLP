@@ -11,7 +11,7 @@
 * **informerName**: 举报者微博名称
 * **informerUrl**: 举报者微博链接
 * **rumormongerName**: 发布谣言者的微博名称
-* **rumormongerUr**: 发布谣言者的微博链接
+* **rumormongerUrl**: 发布谣言者的微博链接
 * **rumorText**: 谣言内容
 * **visitTimes**: 该谣言被访问次数
 * **result**: 该谣言审查结果
@@ -28,7 +28,8 @@
 	  title={中文社交媒体谣言统计语义分析},
 	  author={刘知远 and 张乐 and 涂存超 and 孙茂松},
 	  journal={中国科学: 信息科学},
-	  volume={12},
+	  volume={45},
+	  number={12},
 	  pages={1536--1546},
 	  year={2015}
 	}
@@ -43,7 +44,7 @@
 	  journal={Scientia Sinica Informationis},
 	  volume={45},
 	  number={12},
-	  pages={1536},
+	  pages={1536--1546},
 	  year={2015}
 	}
 ```
