@@ -14,8 +14,8 @@
 [![](https://img.shields.io/badge/dynamic/json?color=blue&label=%E7%9F%A5%E4%B9%8E%E5%85%B3%E6%B3%A8&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dzhihu%26queryKey%3Dmountain-blue-64)](https://www.zhihu.com/people/mountain-blue-64)
 [![](data/.logo图片/.捐赠图片/.Citations-487-red.svg)](https://scholar.google.com/citations?hl=en&user=aqZdfDUAAAAJ)
 
-[![](data/.logo图片/.捐赠图片/.Home-%E4%BA%BA%E7%94%9F%E6%B5%AA%E8%B4%B9%E6%8C%87%E5%8D%97-brightgreen.svg)](http://fighting41love.github.io/archives/)
-[![](data/.logo图片/.捐赠图片/.%E7%8C%8E%E9%80%81%E9%97%A8-CV-orange.svg)](http://fighting41love.github.io/)
+[![](data/.logo图片/.捐赠图片/.Home-%E4%BA%BA%E7%94%9F%E6%B5%AA%E8%B4%B9%E6%8C%87%E5%8D%97-brightgreen.svg)](https://fighting41love.github.io/archives/)
+[![](data/.logo图片/.捐赠图片/.%E7%8C%8E%E9%80%81%E9%97%A8-CV-orange.svg)](https://fighting41love.github.io/)
 <!-- [![](https://img.shields.io/badge/dynamic/json?color=blueviolet&label=github%20followers&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dgithub%26queryKey%3Dfighting41love)](https://github.com/fighting41love) -->
 <!-- [![](https://img.shields.io/badge/Homepage-%E4%BA%BA%E7%94%9F%E6%B5%AA%E8%B4%B9%E6%8C%87%E5%8D%97-brightgreen)](http://fighting41love.github.io/archives/) -->
 
@@ -209,7 +209,7 @@
 | :---        |    :----   |          :--- |
 |QLoRA--Guanaco|一种高效的微调方法，可以在单个48GB的GPU上微调一个拥有65B参数的模型，同时保持完整的16位微调任务性能，并通过QLoRA将梯度反向传播通过一个冻结的、4位量化的预训练语言模型到低秩适配器（LoRA）|[github](https://github.com/artidoro/qlora)|
 |Chinese-Guanaco|一个中文低资源的量化训练/部署方案|[github](https://github.com/jianzhnie/Chinese-Guanaco)|
-|   DeepSpeed Chat: 一键式RLHF训练  |       |   [github](http://github.com/microsoft/DeepSpeed/)    |
+|   DeepSpeed Chat: 一键式RLHF训练  |       |   [github](https://github.com/microsoft/DeepSpeed/)    |
 |   LLMTune: 在消费级GPU上微调大型65B+LLM   |   可以在普通消费级GPU上进行4位微调，例如最大的65B LLAMA模型。LLMTune还实现了LoRA算法和GPTQ算法来压缩和量化LLM，并通过数据并行处理大型模型。此外，LLMTune提供了命令行界面和Python库的使用方式    |  [github](https://github.com/kuleshov-group/llmtune)     |
 |  基于ChatGLM-6B+LoRA在指令数据集上进行微调    |  基于deepspeed支持多卡微调，速度相比单卡提升8-9倍具体设置可见 微调3 基于DeepSpeed进行Lora微调     |    [github](https://github.com/yanqiangmiffy/InstructGLM)   |
 |  微软发布RLHF训练工具DeepSpeed Chat    |       |  [github](https://github.com/microsoft/DeepSpeedExamples/tree/master/applications/DeepSpeed-Chat)     |
@@ -314,7 +314,7 @@
 |  Multi-modal GPT    |   用多模态GPT训练一个能同时接收视觉和语言指令的聊天机器人。基于OpenFlamingo多模态模型，使用各种开放数据集创建各种视觉指导数据，联合训练视觉和语言指导，有效提高模型性能    |   [github](https://github.com/open-mmlab/Multimodal-GPT)    |
 |   AudioGPT   |   Understanding and Generating Speech, Music, Sound, and Talking Head' by AIGC-Audio    |   [github](https://github.com/AIGC-Audio/AudioGPT)    |
 |   text2image-prompt-generator   |    基于GPT-2用25万条Midjourney的promps训练出来的小模型，可以生成高质量的Midjourney  prompt   |    [link](https://huggingface.co/succinctly/text2image-prompt-generator)  [data](https://huggingface.co/datasets/succinctly/midjourney-prompts) |
-|  汇总6个Midjourney以外的免费以文生图服务：    |       |   [Bing Image Creator](http://t.cn/A6C1cnVg) [Playground AI](http://t.cn/A6CtFmLN) [DreamStudio](http://t.cn/A6NSI6la) [Pixlr](http://t.cn/A6NSI6li)  [Leonardo AI ](http://t.cn/A6NSI6lS)[Craiyon](http://t.cn/A6NSI6lX)    |
+|  汇总6个Midjourney以外的免费以文生图服务：    |       |   [Bing Image Creator](https://t.cn/A6C1cnVg) [Playground AI](https://t.cn/A6CtFmLN) [DreamStudio](https://t.cn/A6NSI6la) [Pixlr](https://t.cn/A6NSI6li)  [Leonardo AI ](https://t.cn/A6NSI6lS)[Craiyon](https://t.cn/A6NSI6lX)    |
 | BARK   |   一个非常强大的TTS（文字转语音）项目，这个项目的特点是，它可以在文字中加入提示词，比如“大笑”。这个提示词会变成笑的声音，然后合成到语音里去。它也可以混合“男声”，“女声”，这样再做就可以不用再做拼接操作了    |   [github](https://github.com/suno-ai/bark)    |
 |  whisper    |   在语音转文字（STT，也称ASR）方面，whisper是我用过的最好的，最快的库。没想到，这么快的模型，还能70x的优化空间。我准备部署这个模型，并开放给大家使用，可以用来转录大的语音文件，和进行翻译。这个模型是多语言的，而且能自动识别是什么语言，真的非常强大    |    [github](https://github.com/sanchit-gandhi/whisper-jax)   |
 |  OFA-Chinese：中文多模态统一预训练模型    |  transformers结构的中文OFA模型     |    [github](https://github.com/yangjianxin1/OFA-Chinese)   |
@@ -874,7 +874,7 @@
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :---  |          :--- |
 |   NLP标注平台综述     |        |   [github](https://github.com/alvations/annotate-questionnaire)  |
-|   brat rapid annotation tool 序列标注工具     |        |   [link](http://brat.nlplab.org/index.html)  |
+|   brat rapid annotation tool 序列标注工具     |        |   [link](https://brat.nlplab.org/index.html)  |
 |     Poplar网页版自然语言标注工具   |        |    [github](https://github.com/synyi/poplar) |
 |   LIDA轻量交互式对话标注工具     |        |  [github](https://github.com/Wluper/lida)   |
 |    doccano基于网页的开源协同多语言文本标注工具    |        |   [github](https://github.com/doccano/doccano)  |
