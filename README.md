@@ -131,7 +131,7 @@
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :----   |          :--- |
 |   ChatALL：可以同时与多个AI聊天机器人（含清华、讯飞的产品）    |    可以同时与多个AI聊天机器人（如ChatGPT、Bing Chat、Bard、Alpaca、Vincuna、Claude、ChatGLM、MOSS、iFlytek Spark、ERNIE等）进行对话的工具。它可以并行发送提示给不同的AI机器人，帮助用户找到最好的回答   |  [github-ChatALL](https://github.com/sunner/ChatALL)  |
-|  Chatbot Arena    |  实际场景用Elo rating对 LLM 进行基准测试 - 介绍了 Chatbot Arena，一种针对大型语言模型 (LLM) 的基准平台，采用匿名、随机的方式进行对抗评测，评测方式基于国际象棋等竞技游戏中广泛使用的 Elo rating system。发布了9个流行的开源 LLM 模型的 Elo rating 并推出排行榜。平台采用 FastChat 多模型服务系统，在多个语言下提供交互式界面，数据来源于用户投票。总结了 Chatbot Arena 的优点并计划提供更好的采样算法、排名和服务系统     |   [截止2023年5月3日](https://lmsys.org/blog/2023-05-03-arena/)    |
+|  Chatbot Arena    |  实际场景用Elo rating对 LLM 进行基准测试 - 介绍了 Chatbot Arena，一种针对大型语言模型 (LLM) 的基准平台，采用匿名、随机的方式进行对抗评测，评测方式基于国际象棋等竞技游戏中广泛使用的 Elo rating system。发布了9个流行的开源 LLM 模型的 Elo rating 并推出排行榜。平台采用 FastChat 多模型服务系统，在多个语言下提供交互式界面，数据来源于用户投票。总结了 Chatbot Arena 的优点并计划提供更好的采样算法、排名和服务系统     |   [截至2023年5月3日](https://lmsys.org/blog/2023-05-03-arena/)    |
 |   类ChatGPT模型评测总结   |   大型语言模型(LLM)受到广泛关注，这些强大的模型能够理解复杂的信息，并对各种问题提供类人的回应。其中GPT-3和GPT-4表现最好，Flan-t5和Lit-LLaMA表现也不错。但要注意，模型商用可能需要付费和数据共享    |  [blog](https://lightning.ai/pages/community/community-discussions/the-ultimate-battle-of-language-models-lit-llama-vs-gpt3.5-vs-bloom-vs/)     |
 |   大型语言模型（LLMs）大盘点   |       |   [blog](https://mp.weixin.qq.com/s/y81NvvWqyOnaBoKyV_1f6A)    |
 |   大模型评测方面的最新研究   |    长文本建模一直是ChaGPT令人惊艳的能力之一，我们以【篇章翻译】为实验场景，对大模型的篇章建模能力进行全面、细粒度的测试。   |  [paper](https://arxiv.org/abs/2304.02210)     |
@@ -256,7 +256,7 @@
 | :---        |    :----   |          :--- |
 |   privateGPT    |    基于GPT4All-J的私有化部署文档问答平台，无需联网，能100%保证用户的隐私不泄露。提供了一个API，用户可以使用自己的文档进行交互式问答和生成文本。此外，平台支持自定义训练数据和模型参数，以满足个性化需求    |  [github-privateGPT](https://github.com/imartinez/privateGPT)  |
 |  Auto-evaluator   |  文档问答的自动评估 ；、     |  [github](https://github.com/langchain-ai/auto-evaluator)    |
-|   PDF GP   |   一个基于 GPT 实现的开源 PDF 文档聊天方案,主要实现以下功能：跟 PDF 文档进行一对一对话；自动切割内容，并使用强大的深度平均网络编码器来生成嵌入；对 PDF 内容执行语义搜索，并将最相关的嵌入传递给 Open AI；自定义逻辑，生成更精确的响应信息，速度要比 OpenAI 的快。    |    [github](https://github.com/bhaskatripathi/pdfGPT)   |
+|   PDF GP   |   一个基于 GPT 实现的开源 PDF 文档聊天方案，主要实现以下功能：跟 PDF 文档进行一对一对话；自动切割内容，并使用强大的深度平均网络编码器来生成嵌入；对 PDF 内容执行语义搜索，并将最相关的嵌入传递给 Open AI；自定义逻辑，生成更精确的响应信息，速度要比 OpenAI 的快。    |    [github](https://github.com/bhaskatripathi/pdfGPT)   |
 |Redis-LLM-Document-Chat|用LlamaIndex、Redis和OpenAI与PDF文档进行交互，包含一个Jupyter笔记本，演示了如何使用Redis作为向量数据库来存储和检索文档向量，还展示了如何使用LlamaIndex在文档中执行语义搜索，以及如何利用OpenAI提供类似聊天机器人的体验|[github](https://github.com/RedisVentures/LLM-Document-Chat)|
 |doc-chatbot|GPT-4 + Pinecone + LangChain + MongoDB实现的文档聊天机器人，可多文件、多话题和多窗口聊天，聊天历史由MongoDB保存|[github](https://github.com/dissorial/doc-chatbot )|
 |document.ai|基于向量数据库与GPT3.5的通用本地知识库方案(A universal local knowledge base solution based on vector database and GPT3.5)|[github](https://github.com/GanymedeNil/document.ai)|
@@ -343,7 +343,7 @@
 | :---        |    :----   |          :--- |
 |   人名语料库    |        |  [wainshine/Chinese-Names-Corpus](https://github.com/wainshine/Chinese-Names-Corpus)  |
 |   Chinese-Word-Vectors    |  各种中文词向量      |  [github repo](https://github.com/Embedding/Chinese-Word-Vectors)  |
-|    中文聊天语料    |   该库搜集了包含豆瓣多轮, PTT八卦语料, 青云语料, 电视剧对白语料, 贴吧论坛回帖语料,微博语料,小黄鸡语料     |  [link](https://github.com/codemayq/chaotbot_corpus_Chinese)  |
+|    中文聊天语料    |   该库搜集了包含豆瓣多轮, PTT八卦语料, 青云语料, 电视剧对白语料, 贴吧论坛回帖语料，微博语料，小黄鸡语料     |  [link](https://github.com/codemayq/chaotbot_corpus_Chinese)  |
 |    中文谣言数据    |     该数据文件中，每一行为一条json格式的谣言数据   |   [github](https://github.com/thunlp/Chinese_Rumor_Dataset)  |
 |     中文问答数据集   |        |  [链接](https://pan.baidu.com/s/1QUsKcFWZ7Tg1dk_AbldZ1A) 提取码 2dva  |
 |    微信公众号语料   |   3G语料，包含部分网络抓取的微信公众号的文章，已经去除HTML，只包含了纯文本。每行一篇，是JSON格式，name是微信公众号名字，account是微信公众号ID，title是题目，content是正文     | [github](https://github.com/nonamestreet/weixin_public_corpus)    |
@@ -379,7 +379,7 @@
 |   类人名/地名/组织机构名的命名体识别数据集     |        |  [github](https://github.com/LG-1/video_music_book_datasets)  |
 |    中文语言理解测评基准    |    包括代表性的数据集&基准模型&语料库&排行榜   |   [github](https://github.com/brightmart/ChineseGLUE)  |
 |    OpenCLaP多领域开源中文预训练语言模型仓库    |   民事文书、刑事文书、百度百科 |    [github](https://github.com/thunlp/OpenCLaP) |
-|   中文全词覆盖BERT及两份阅读理解数据     |      DRCD数据集：由中国台湾台达研究院发布，其形式与SQuAD相同，是基于繁体中文的抽取式阅读理解数据集。<br>CMRC 2018数据集:哈工大讯飞联合实验室发布的中文机器阅读理解数据。根据给定问题，系统需要从篇章中抽取出片段作为答案，形式与SQuAD相同。|    [github](https://github.com/ymcui/Chinese-BERT-wwm) |
+|   中文全词覆盖BERT及两份阅读理解数据     |      DRCD数据集：由中国台湾台达研究院发布，其形式与SQuAD相同，是基于繁体中文的抽取式阅读理解数据集。<br>CMRC 2018数据集：哈工大讯飞联合实验室发布的中文机器阅读理解数据。根据给定问题，系统需要从篇章中抽取出片段作为答案，形式与SQuAD相同。|    [github](https://github.com/ymcui/Chinese-BERT-wwm) |
 |  Dakshina数据集     |    十二种南亚语言的拉丁/本地文字平行数据集合     |   [github](https://github.com/google-research-datasets/dakshina)  |
 |    OPUS-100    |   以英文为中心的多语(100种)平行语料     |   [github](https://github.com/EdinburghNLP/opus-100-corpus)  |
 |      中文阅读理解数据集  |        |   [github](https://github.com/ymcui/Chinese-RC-Datasets)  |
@@ -399,8 +399,8 @@
 | :---        |    :---  |          :--- |
 |  textfilter     |    中英文敏感词过滤    |  [observerss/textfilter](https://github.com/observerss/textfilter)  |
 |   人名抽取功能    |   中文（现代、古代）名字、日文名字、中文的姓和名、称呼（大姨妈、小姨妈等）、英文->中文名字（李约翰）、成语词典   |  [cocoNLP](https://github.com/fighting41love/cocoNLP)  |
-|   中文缩写库    | 全国人大: 全国 人民 代表大会; 中国: 中华人民共和国;女网赛: 女子/n 网球/n 比赛/vn  |  [github](https://github.com/zhangyics/Chinese-abbreviation-dataset/blob/master/dev_set.txt)  |
-|   汉语拆字词典    |  漢字	拆法 (一)	拆法 (二)	拆法 (三) 拆	手 斥	扌 斥	才 斥    |  [kfcd/chaizi](https://github.com/kfcd/chaizi)  |
+|   中文缩写库    | 全国人大: 全国 人民 代表大会; 中国: 中华人民共和国；女网赛: 女子/n 网球/n 比赛/vn  |  [github](https://github.com/zhangyics/Chinese-abbreviation-dataset/blob/master/dev_set.txt)  |
+|   汉语拆字词典    |  汉字	拆法 (一)	拆法 (二)	拆法 (三) 拆	手 斥	扌 斥	才 斥    |  [kfcd/chaizi](https://github.com/kfcd/chaizi)  |
 |    词汇情感值   |    山泉水:0.400704566541 <br>  充沛:	0.37006739587   |   [rainarch/SentiBridge](https://github.com/rainarch/SentiBridge/blob/master/Entity_Emotion_Express/CCF_data/pair_mine_result) |
 |   中文词库、停用词、敏感词    |        |  [dongxiexidian/Chinese](https://github.com/fighting41love/Chinese_from_dongxiexidian)  |
 |   python-pinyin    |   汉字转拼音     |  [mozillazg/python-pinyin](https://github.com/mozillazg/python-pinyin)  |
@@ -410,7 +410,7 @@
 |   wordninja    |   无空格英文串分割、抽取单词     | [wordninja](https://github.com/keredson/wordninja)  |
 |   汽车品牌、汽车零件相关词汇    |        |  [data](https://github.com/fighting41love/funNLP/tree/master/data)|     公司名字大全   |        |   [github repo](https://github.com/wainshine/Company-Names-Corpus)
 |   THU整理的词库   | IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库    | [link](http://thuctc.thunlp.org/)   |
-|   罪名法务名词及分类模型    |    包含856项罪名知识图谱, 基于280万罪名训练库的罪名预测,基于20W法务问答对的13类问题分类与法律资讯问答功能    |    [github](https://github.com/liuhuanyong/CrimeKgAssitant)     |
+|   罪名法务名词及分类模型    |    包含856项罪名知识图谱, 基于280万罪名训练库的罪名预测，基于20W法务问答对的13类问题分类与法律资讯问答功能    |    [github](https://github.com/liuhuanyong/CrimeKgAssitant)     |
 |   分词语料库+代码    |        |  [百度网盘链接](https://pan.baidu.com/s/1MXZONaLgeaw0_TxZZDAIYQ)     - 提取码 pea6  |
 |  基于Bi-LSTM + CRF的中文分词+词性标注     |   keras实现     |  [link](https://github.com/GlassyWing/bi-lstm-crf)  |
 | 基于Universal Transformer + CRF 的中文分词和词性标注    |        |  [link](https://github.com/GlassyWing/transformer-word-segmenter)  |
@@ -464,7 +464,7 @@
 |    中文的GPT2训练代码    |        |    [github](https://github.com/Morizeyao/GPT2-Chinese) |
 |   XLMFacebook的跨语言预训练语言模型     |        |   [github](https://github.com/facebookresearch/XLM)  |
 |    海量中文预训练ALBERT模型    |        |  [github](https://github.com/brightmart/albert_zh)   |
-|    Transformers 20    |    支持TensorFlow 20 和 PyTorch 的自然语言处理预训练语言模型(BERT, GPT-2, RoBERTa, XLM, DistilBert, XLNet…) 8种架构/33种预训练模型/102种语言   | [github](https://github.com/huggingface/transformers)    |
+|    Transformers 20    |    支持TensorFlow 20 和 PyTorch 的自然语言处理预训练语言模型(BERT, GPT-2, RoBERTa, XLM, DistilBert, XLNet……) 8种架构/33种预训练模型/102种语言   | [github](https://github.com/huggingface/transformers)    |
 |    8篇论文梳理BERT相关模型进展与反思    |        |    [github](https://wwwmsracn/zh-cn/news/features/bert) |
 |    法文RoBERTa预训练语言模型    |    用138GB语料训练的法文RoBERTa预训练语言模型    |   [link](https://camembert-model.fr/)  |
 |     中文预训练 ELECTREA 模型    |    基于对抗学习 pretrain Chinese Model    |   [github](https://github.com/CLUEbenchmark/ELECTRA)  |
@@ -725,10 +725,10 @@
 | :---        |    :---  |          :--- |
 |    句子、QA相似度匹配MatchZoo    |   文本相似度匹配算法的集合，包含多个深度学习的方法，值得尝试。    |    [github](https://github.com/NTMC-Community/MatchZoo)  |
 |    中文问题句子相似度计算比赛及方案汇总    |        |   [github](https://github.com/ShuaichiLi/Chinese-sentence-similarity-task)  |
-|    similarity相似度计算工具包    |   java编写,用于词语、短语、句子、词法分析、情感分析、语义分析等相关的相似度计算    |  [github](https://github.com/shibing624/similarity)   |
+|    similarity相似度计算工具包    |   java编写，用于词语、短语、句子、词法分析、情感分析、语义分析等相关的相似度计算    |  [github](https://github.com/shibing624/similarity)   |
 |    中文词语相似度计算方法    |  综合了同义词词林扩展版与知网（Hownet）的词语相似度计算方法，词汇覆盖更多、结果更准确。      |    [gihtub](https://github.com/yaleimeng/Final_word_Similarity) |
 |    Python字符串相似性算法库    |        |    [github](https://github.com/luozhouyang/python-string-similarity) |
-|    基于Siamese bilstm模型的相似句子判定模型,提供训练数据集和测试数据集    |    提供了10万个训练样本    | [github](https://github.com/liuhuanyong/SiameseSentenceSimilarity)    |
+|    基于Siamese bilstm模型的相似句子判定模型，提供训练数据集和测试数据集    |    提供了10万个训练样本    | [github](https://github.com/liuhuanyong/SiameseSentenceSimilarity)    |
 
 
 # 文本数据增强
@@ -1002,7 +1002,7 @@
 |    Blackstone面向非结构化法律文本的spaCy pipeline和NLP模型    |        |    [github](https://github.com/ICLRandD/Blackstone) |
 |   法务智能文献资源列表     |        |  [github](https://github.com/thunlp/LegalPapers)   |
 |   基于金融-司法领域(兼有闲聊性质)的聊天机器人     |        |   [github](https://github.com/charlesXu86/Chatbot_CN)  |
-|   罪名法务名词及分类模型    |    包含856项罪名知识图谱, 基于280万罪名训练库的罪名预测,基于20W法务问答对的13类问题分类与法律资讯问答功能    |    [github](https://github.com/liuhuanyong/CrimeKgAssitant)     |
+|   罪名法务名词及分类模型    |    包含856项罪名知识图谱, 基于280万罪名训练库的罪名预测，基于20W法务问答对的13类问题分类与法律资讯问答功能    |    [github](https://github.com/liuhuanyong/CrimeKgAssitant)     |
 |法律NLP相关资源大列表||[github](https://github.com/maastrichtlawtech/awesome-legal-nlp)|
 
 # 文本生成图像
