@@ -418,6 +418,7 @@
 |   chinese-xinhua      |    中华新华字典数据库及api，包括常用歇后语、成语、词语和汉字    |   [github](https://github.com/pwxcoo/chinese-xinhua)  |
 |   SpaCy 中文模型     |   包含Parser, NER, 语法树等功能。有一些英文package使用spacy的英文模型的，如果要适配中文，可能需要使用spacy中文模型。     |   [github](https://github.com/howl-anderson/Chinese_models_for_SpaCy)    |
 |    中文字符数据    |        |  [github](https://github.com/skishore/makemeahanzi)   |
+|   Word Atlas (词光) 开源英汉学术词库    |   CC BY 4.0 开源 7,298 雅思/学术英文词条、原创场景插画及 14,596 句英美双音完整例句数据集（配套原生 FSRS-6 iOS App）    |  [github](https://github.com/designfuchen/word-atlas)  |
 |    Synonyms中文近义词工具包    |        |   [github](https://github.com/huyingxi/Synonyms)  |
 |   HarvestText     |   领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）     |   [github](https://github.com/blmoistawinde/HarvestText)   |
 |    word2word    |    方便易用的多语言词-词对集62种语言/3,564个多语言对    |   [github](https://github.com/Kyubyong/word2word)  |
