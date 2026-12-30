@@ -4,7 +4,19 @@
 
 ## 数据集介绍
 
-该数据文件中，每一行为一条json格式的谣言数据，字段释义如下：
+`rumors_v170613.json` 使用 JSON Lines 格式，每行是一个独立的 JSON 对象。用 `json.load()` 一次读取整个文件会在第二行报错（`Extra data`）。
+
+在本目录下运行以下 Python 代码，可以逐行解析并统计记录数：
+
+```python
+import json
+
+with open("rumors_v170613.json", encoding="utf-8") as f:
+    records = (json.loads(line) for line in f)
+    print(sum(1 for record in records))  # 31669
+```
+
+字段释义如下：
 
 * **rumorCode**: 该条谣言的唯一编码，可以通过该编码直接访问该谣言举报页面。
 * **title**: 该条谣言被举报的标题内容
