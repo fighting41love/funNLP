@@ -288,7 +288,7 @@
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :----   |          :--- |
-|   Databricks   |   （Dolly模型的作者）在edX发布了两个免费课程程，其中第二个是关于LLM是如何构建的。    |   [link](www.edx.org/course/large-language-models-foundation-models-from-the-ground-up)    |
+|   Databricks   |   （Dolly模型的作者）在edX发布了两个免费课程程，其中第二个是关于LLM是如何构建的。    |   [link](https://www.edx.org/course/large-language-models-foundation-models-from-the-ground-up)    |
 |   大语言模型技术分享系列   |   东北大学自然语言处理实验室    |   [video](https://weibo.com/l/wblive/p/show/1022:2321324895201478181292)    |
 |  GPT-4是如何工作的？如何利用GPT-4打造智能程序？    |  哈佛大学CS50公开课     |   [video](https://weibo.com/tv/show/1034:4897967430107165?from=old_pc_videoshow)    |
 |  提示工程最佳实践：Andrew Ng 提示工程新课摘要+LangChain经验总结    |       |   [medium_blog](https://sophiamyang.medium.com/best-practices-in-prompt-engineering-a18d6bab904b)    |
